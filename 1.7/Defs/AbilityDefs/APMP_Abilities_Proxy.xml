@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<AbilityDef>
+		<defName>APMP_PhaseSwap</defName>
+		<label>phase swap</label>
+		<description>Fold space along the neural link and trade places with the master in an instant. The master must stand on the same map within range.</description>
+		<iconPath>UI/Abilities/MechLongJump</iconPath>
+		<cooldownTicksRange>60000</cooldownTicksRange>
+		<sendMessageOnCooldownComplete>true</sendMessageOnCooldownComplete>
+		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+		<hostile>false</hostile>
+		<targetRequired>false</targetRequired>
+		<displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+		<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<label>phase swap</label>
+			<drawAimPie>false</drawAimPie>
+			<warmupTime>0</warmupTime>
+			<violent>false</violent>
+			<requireLineOfSight>false</requireLineOfSight>
+			<targetable>false</targetable>
+			<targetParams>
+				<canTargetSelf>true</canTargetSelf>
+			</targetParams>
+			<soundCast>Psycast_Skip_Entry</soundCast>
+		</verbProperties>
+		<comps>
+			<li Class="ApexMechanoidsProxy.Abilities.CompProperties_AbilityPhaseSwap">
+				<range>19.9</range>
+			</li>
+		</comps>
+	</AbilityDef>
+
+</Defs>

@@ -11,6 +11,9 @@
 		<weaponMoney>0~0</weaponMoney>
 		<weaponTags Inherit="False" />
 		<techHediffsChance>0</techHediffsChance>
+		<abilities>
+			<li>APMP_PhaseSwap</li>
+		</abilities>
 		<controlGroupPortraitZoom>1.4</controlGroupPortraitZoom>
 		<lifeStages>
 			<li>

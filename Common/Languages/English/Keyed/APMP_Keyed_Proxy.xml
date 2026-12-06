@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	<APMP_OnlyOneProxy>Only one proxy can exist at a time.</APMP_OnlyOneProxy>
+	<APMP_PhaseSwapNoMaster>The proxy has no master to swap with.</APMP_PhaseSwapNoMaster>
+	<APMP_PhaseSwapMasterAway>{MASTER_labelShort} is not on this map.</APMP_PhaseSwapMasterAway>
+	<APMP_PhaseSwapOutOfRange>{MASTER_labelShort} is out of phase swap range.</APMP_PhaseSwapOutOfRange>
 </LanguageData>

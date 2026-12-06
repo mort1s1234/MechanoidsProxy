@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	<APMP_OnlyOneProxy>Es kann immer nur einen Proxy geben.</APMP_OnlyOneProxy>
+	<APMP_PhaseSwapNoMaster>Der Proxy hat keinen Meister zum Tauschen.</APMP_PhaseSwapNoMaster>
+	<APMP_PhaseSwapMasterAway>{MASTER_labelShort} ist nicht auf dieser Karte.</APMP_PhaseSwapMasterAway>
+	<APMP_PhaseSwapOutOfRange>{MASTER_labelShort} ist außer Reichweite des Phasentauschs.</APMP_PhaseSwapOutOfRange>
 </LanguageData>
