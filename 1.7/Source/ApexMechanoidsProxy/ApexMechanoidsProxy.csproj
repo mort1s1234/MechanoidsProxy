@@ -28,7 +28,7 @@
     <Compile Include="Unit\CompProxy.cs" />
     <Compile Include="Unit\Patches\Patch_SkillRecord_NoLearning.cs" />
     <Compile Include="Unit\Patches\Patch_ITabPawnSocial_ShowForProxy.cs" />
-    <Compile Include="Unit\Patches\Patch_FloatMenuOptionProvider_EquipForProxy.cs" />
+    <Compile Include="Unit\Patches\Patch_FloatMenuOptionProvider_OpenForProxy.cs" />
     <Compile Include="Unit\ProxyLimit.cs" />
     <Compile Include="Unit\RecipeWorker_GestateProxy.cs" />
     <Compile Include="Unit\Patches\Patch_BillMech_OneProxy.cs" />
