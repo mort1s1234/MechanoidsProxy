@@ -39,6 +39,8 @@
     <Compile Include="NeuralLink\Patches\Patch_SkillRequirement_ProxySkill.cs" />
     <Compile Include="Abilities\CompProperties_AbilityPhaseSwap.cs" />
     <Compile Include="Abilities\CompAbilityEffect_PhaseSwap.cs" />
+    <Compile Include="Humanity\CompProperties_ProxyHumanity.cs" />
+    <Compile Include="Humanity\CompProxyHumanity.cs" />
   </ItemGroup>
 
   <ItemGroup>

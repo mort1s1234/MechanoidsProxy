@@ -67,6 +67,11 @@
 		</race>
 		<comps>
 			<li Class="ApexMechanoidsProxy.Unit.CompProperties_Proxy" />
+			<li Class="ApexMechanoidsProxy.Humanity.CompProperties_ProxyHumanity">
+				<start>-30</start>
+				<min>-100</min>
+				<max>100</max>
+			</li>
 		</comps>
 		<modExtensions>
 			<li Class="ApexMechanoidsProxy.NeuralLink.ProxyNeuralLinkExtension">
