@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>ApexMechanoidsProxy</AssemblyName>
+    <RootNamespace>ApexMechanoidsProxy</RootNamespace>
+    <NuGetAudit>false</NuGetAudit>
+    <Deterministic>true</Deterministic>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <PathMap>$(MSBuildThisFileDirectory)=/_/</PathMap>
+    <OutputPath>..\..\Assemblies\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Main_HarmonyInitializer.cs" />
+    <Compile Include="APMP_DefOf.cs" />
+    <Compile Include="Unit\ProxyUtility.cs" />
+    <Compile Include="Unit\ProxyTrackers.cs" />
+    <Compile Include="Unit\CompProperties_Proxy.cs" />
+    <Compile Include="Unit\CompProxy.cs" />
+    <Compile Include="Unit\Patches\Patch_SkillRecord_NoLearning.cs" />
+    <Compile Include="Unit\Patches\Patch_ITabPawnSocial_ShowForProxy.cs" />
+    <Compile Include="Unit\Patches\Patch_FloatMenuOptionProvider_EquipForProxy.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.4995-unstable" />
+    <PackageReference Include="Lib.Harmony" Version="3.0.0-rc.4" ExcludeAssets="runtime" PrivateAssets="all" />
+  </ItemGroup>
+</Project>

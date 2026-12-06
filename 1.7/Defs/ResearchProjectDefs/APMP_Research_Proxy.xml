@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ResearchProjectDef ParentName="MechtechBase">
+		<defName>APMP_ProxyProtocol</defName>
+		<label>proxy protocol</label>
+		<description>The technology needed for your mechanitor to gestate a proxy, a humanoid mechanoid that acts as the mechanitor's right hand.</description>
+		<baseCost>3000</baseCost>
+		<techLevel>Spacer</techLevel>
+		<researchViewX>16.00</researchViewX>
+		<researchViewY>6.20</researchViewY>
+		<prerequisites>
+			<li>HighMechtech</li>
+		</prerequisites>
+		<requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+		<requiredResearchFacilities>
+			<li>MultiAnalyzer</li>
+		</requiredResearchFacilities>
+	</ResearchProjectDef>
+
+</Defs>

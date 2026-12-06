@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<PawnKindDef ParentName="BaseMechanoidKind">
+		<defName>APMP_Mech_Proxy</defName>
+		<label>proxy</label>
+		<race>APMP_Mech_Proxy</race>
+		<combatPower>250</combatPower>
+		<canMeleeAttack>false</canMeleeAttack>
+		<destroyGearOnDrop>false</destroyGearOnDrop>
+		<weaponMoney>0~0</weaponMoney>
+		<weaponTags Inherit="False" />
+		<techHediffsChance>0</techHediffsChance>
+		<controlGroupPortraitZoom>1.4</controlGroupPortraitZoom>
+		<lifeStages>
+			<li>
+				<bodyGraphicData>
+					<texPath>APMP/Proxy/Proxy</texPath>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<drawSize>1.5</drawSize>
+					<shadowData>
+						<volume>(0.4, 0.8, 0.4)</volume>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+		</lifeStages>
+	</PawnKindDef>
+
+</Defs>

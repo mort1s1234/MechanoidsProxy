@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>APMP_Scenario_ProxyProtocol</defName>
+		<label>The Proxy Protocol</label>
+		<description>Every mechanitor commands a swarm. You built something closer: a humanoid mechanoid wired to your own mind, able to hold a rifle, copy what you know and stand where you stand. The core worlds called it an abomination, so you left with your proxy and two worker mechs for a rimworld where nobody asks what it is.\n\nNote: Since your starting character will lack some skills, this is a difficult scenario.</description>
+		<scenario>
+			<summary>One mechanitor, the proxy bound to them, and two worker mechanoids.</summary>
+			<parts>
+
+				<li Class="ScenPart_GameStartDialog">
+					<def>GameStartDialog</def>
+					<text>Every mechanitor commands a swarm. You built something closer: a humanoid mechanoid wired to your own mind, able to hold a rifle, copy what you know and stand where you stand.\n\nThe core worlds called it an abomination, so you left with your proxy and two worker mechs.\n\nNow you land on a rimworld where nobody asks what it is. What it becomes is up to the two of you.</text>
+					<closeSound>GameStartSting</closeSound>
+				</li>
+
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
+					<def>ConfigurePawnsKindDefs</def>
+					<pawnChoiceCount>8</pawnChoiceCount>
+					<leftBehindPawnKind>Mechanitor</leftBehindPawnKind>
+					<kindCounts>
+						<li>
+							<kindDef>Mechanitor</kindDef>
+							<count>1</count>
+							<requiredAtStart>true</requiredAtStart>
+						</li>
+					</kindCounts>
+				</li>
+
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+					<visible>false</visible>
+					<method>DropPods</method>
+				</li>
+
+				<li Class="ScenPart_StartingResearch">
+					<def>StartingResearch</def>
+					<project>MicroelectronicsBasics</project>
+				</li>
+				<li Class="ScenPart_StartingResearch">
+					<def>StartingResearch</def>
+					<project>BasicMechtech</project>
+				</li>
+				<li Class="ScenPart_StartingResearch">
+					<def>StartingResearch</def>
+					<project>Batteries</project>
+				</li>
+
+				<li Class="ScenPart_StartingMech">
+					<def>StartingMech</def>
+					<mechKind>APMP_Mech_Proxy</mechKind>
+					<overseenByPlayerPawnChance>1</overseenByPlayerPawnChance>
+				</li>
+				<li Class="ScenPart_StartingMech">
+					<def>StartingMech</def>
+					<mechKind>Mech_Lifter</mechKind>
+					<overseenByPlayerPawnChance>1</overseenByPlayerPawnChance>
+				</li>
+				<li Class="ScenPart_StartingMech">
+					<def>StartingMech</def>
+					<mechKind>Mech_Constructoid</mechKind>
+					<overseenByPlayerPawnChance>1</overseenByPlayerPawnChance>
+				</li>
+
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Gun_AssaultRifle</thingDef>
+					<quality>Normal</quality>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Silver</thingDef>
+					<count>800</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MealSurvivalPack</thingDef>
+					<count>40</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MedicineIndustrial</thingDef>
+					<count>10</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>ComponentIndustrial</thingDef>
+					<count>40</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Steel</thingDef>
+					<count>900</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Plasteel</thingDef>
+					<count>100</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>SubcoreBasic</thingDef>
+					<count>5</count>
+				</li>
+
+				<li Class="ScenPart_DisableMapGen">
+					<def>DisableExostriderRemains</def>
+				</li>
+
+			</parts>
+		</scenario>
+	</ScenarioDef>
+
+</Defs>

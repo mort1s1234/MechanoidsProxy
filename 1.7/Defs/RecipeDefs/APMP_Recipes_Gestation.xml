@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<RecipeDef ParentName="MediumMechanoidRecipe">
+		<defName>APMP_GestateProxy</defName>
+		<label>gestate proxy</label>
+		<description>Gestate a proxy mechanoid.</description>
+		<researchPrerequisite>APMP_ProxyProtocol</researchPrerequisite>
+		<gestationCycles>4</gestationCycles>
+		<ingredients Inherit="False">
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>150</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Plasteel</li>
+					</thingDefs>
+				</filter>
+				<count>100</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>ComponentSpacer</li>
+					</thingDefs>
+				</filter>
+				<count>2</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>SubcoreHigh</li>
+					</thingDefs>
+				</filter>
+				<count>1</count>
+			</li>
+		</ingredients>
+		<products>
+			<APMP_Mech_Proxy>1</APMP_Mech_Proxy>
+		</products>
+		<descriptionHyperlinks>
+			<ThingDef>APMP_Mech_Proxy</ThingDef>
+		</descriptionHyperlinks>
+	</RecipeDef>
+
+</Defs>

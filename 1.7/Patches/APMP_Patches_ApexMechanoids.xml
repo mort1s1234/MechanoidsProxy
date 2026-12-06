@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ResearchProjectDef[defName="ApexMechtech"]</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/ResearchProjectDef[defName="APMP_ProxyProtocol"]/prerequisites</xpath>
+			<value>
+				<li>ApexMechtech</li>
+			</value>
+		</match>
+	</Operation>
+
+</Patch>

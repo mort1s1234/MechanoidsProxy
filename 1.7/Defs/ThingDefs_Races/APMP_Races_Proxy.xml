@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThingDef ParentName="BaseMechanoidWalker">
+		<defName>APMP_Mech_Proxy</defName>
+		<label>proxy</label>
+		<description>A humanoid mechanoid built to serve a mechanitor as right hand and neural proxy. It handles any weapon made for human hands, but its frame is not built for melee.</description>
+		<statBases>
+			<MarketValue>2400</MarketValue>
+			<MoveSpeed>4.6</MoveSpeed>
+			<ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+			<ArmorRating_Sharp>0.45</ArmorRating_Sharp>
+			<BandwidthCost>3</BandwidthCost>
+			<CarryingCapacity>75</CarryingCapacity>
+			<WorkSpeedGlobal>1</WorkSpeedGlobal>
+		</statBases>
+		<inspectorTabs>
+			<li>ITab_Pawn_Character</li>
+			<li>ITab_Pawn_Log</li>
+			<li>ITab_Pawn_Gear</li>
+			<li>ITab_Pawn_Social</li>
+			<li>ITab_Pawn_Needs</li>
+			<li>ITab_Pawn_Health</li>
+		</inspectorTabs>
+		<tools>
+			<li>
+				<label>left fist</label>
+				<labelNoLocation>fist</labelNoLocation>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>8</power>
+				<cooldownTime>2</cooldownTime>
+				<linkedBodyPartsGroup>LeftHand</linkedBodyPartsGroup>
+			</li>
+			<li>
+				<label>right fist</label>
+				<labelNoLocation>fist</labelNoLocation>
+				<capacities>
+					<li>Blunt</li>
+				</capacities>
+				<power>8</power>
+				<cooldownTime>2</cooldownTime>
+				<linkedBodyPartsGroup>RightHand</linkedBodyPartsGroup>
+			</li>
+		</tools>
+		<race>
+			<body>APMP_Proxy</body>
+			<baseHealthScale>1.2</baseHealthScale>
+			<mechEnabledWorkTypes>
+				<li>Firefighter</li>
+				<li>Doctor</li>
+				<li>Construction</li>
+				<li>Growing</li>
+				<li>Mining</li>
+				<li>PlantCutting</li>
+				<li>Smithing</li>
+				<li>Tailoring</li>
+				<li>Art</li>
+				<li>Crafting</li>
+				<li>Cooking</li>
+				<li>Hauling</li>
+				<li>Cleaning</li>
+				<li>Research</li>
+			</mechEnabledWorkTypes>
+		</race>
+		<comps>
+			<li Class="ApexMechanoidsProxy.Unit.CompProperties_Proxy" />
+		</comps>
+	</ThingDef>
+
+</Defs>
