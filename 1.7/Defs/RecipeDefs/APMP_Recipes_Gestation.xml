@@ -5,6 +5,7 @@
 		<defName>APMP_GestateProxy</defName>
 		<label>gestate proxy</label>
 		<description>Gestate a proxy mechanoid.</description>
+		<workerClass>ApexMechanoidsProxy.Unit.RecipeWorker_GestateProxy</workerClass>
 		<researchPrerequisite>APMP_ProxyProtocol</researchPrerequisite>
 		<gestationCycles>4</gestationCycles>
 		<ingredients Inherit="False">

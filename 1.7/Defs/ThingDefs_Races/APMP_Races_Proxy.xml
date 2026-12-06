@@ -47,6 +47,7 @@
 		<race>
 			<body>APMP_Proxy</body>
 			<baseHealthScale>1.2</baseHealthScale>
+			<mechFixedSkillLevel>20</mechFixedSkillLevel>
 			<mechEnabledWorkTypes>
 				<li>Firefighter</li>
 				<li>Doctor</li>
@@ -67,6 +68,15 @@
 		<comps>
 			<li Class="ApexMechanoidsProxy.Unit.CompProperties_Proxy" />
 		</comps>
+		<modExtensions>
+			<li Class="ApexMechanoidsProxy.NeuralLink.ProxyNeuralLinkExtension">
+				<commandRange>24.9</commandRange>
+				<farFactor>0.5</farFactor>
+				<offMapFactor>0.25</offMapFactor>
+				<levelWithoutMaster>0</levelWithoutMaster>
+				<refreshTicks>60</refreshTicks>
+			</li>
+		</modExtensions>
 	</ThingDef>
 
 </Defs>

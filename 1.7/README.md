@@ -1,9 +1,10 @@
 # RimWorld 1.7
 
 Apex Mechanoids Proxy adds the Proxy, a humanoid mechanoid that serves a mechanitor as its right
-hand and neural proxy. Start with one in the scenario The Proxy Protocol, or gestate more after the
-proxy protocol research. It uses any humanlike weapon, copies its master's skills while near them,
-swaps places with them, and grows through a visual novel story into one of three final builds.
+hand and neural proxy. Start with one in the scenario The Proxy Protocol, or gestate one after the
+proxy protocol research; a colony has one Proxy at most. It uses any humanlike weapon, copies its
+master's skills while near them, swaps places with them, and grows through a visual novel story
+into one of three final builds.
 
 Version-specific definitions, patches, assemblies and sources live in `1.7/`. Textures, sounds,
 portraits, voice lines and translations shared across versions live in `Common/`.

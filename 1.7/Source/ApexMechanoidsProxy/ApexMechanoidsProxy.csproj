@@ -29,6 +29,14 @@
     <Compile Include="Unit\Patches\Patch_SkillRecord_NoLearning.cs" />
     <Compile Include="Unit\Patches\Patch_ITabPawnSocial_ShowForProxy.cs" />
     <Compile Include="Unit\Patches\Patch_FloatMenuOptionProvider_EquipForProxy.cs" />
+    <Compile Include="Unit\ProxyLimit.cs" />
+    <Compile Include="Unit\RecipeWorker_GestateProxy.cs" />
+    <Compile Include="Unit\Patches\Patch_BillMech_OneProxy.cs" />
+    <Compile Include="NeuralLink\ProxyNeuralLinkExtension.cs" />
+    <Compile Include="NeuralLink\NeuralLinkUtility.cs" />
+    <Compile Include="NeuralLink\Patches\Patch_SkillRecord_CopyMasterLevel.cs" />
+    <Compile Include="NeuralLink\Patches\Patch_QualityUtility_ProxySkill.cs" />
+    <Compile Include="NeuralLink\Patches\Patch_SkillRequirement_ProxySkill.cs" />
   </ItemGroup>
 
   <ItemGroup>

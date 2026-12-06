@@ -14,17 +14,6 @@ namespace ApexMechanoidsProxy.Unit
             if (proxy.skills == null)
             {
                 proxy.skills = new Pawn_SkillTracker(proxy);
-                SetFixedLevels(proxy);
-            }
-        }
-
-        private static void SetFixedLevels(Pawn proxy)
-        {
-            int fixedLevel = proxy.RaceProps.mechFixedSkillLevel;
-            foreach (SkillRecord skill in proxy.skills.skills)
-            {
-                skill.Level = fixedLevel;
-                skill.passion = Passion.None;
             }
         }
     }
