@@ -54,7 +54,7 @@ namespace ApexMechanoidsProxy.Abilities
             UnfogAround(master);
         }
 
-        private AcceptanceReport CanSwap(Pawn master)
+        protected AcceptanceReport CanSwap(Pawn master)
         {
             Pawn proxy = parent.pawn;
             if (master == null)

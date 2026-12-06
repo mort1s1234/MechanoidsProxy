@@ -4,4 +4,19 @@
 	<APMP_PhaseSwapNoMaster>The proxy has no master to swap with.</APMP_PhaseSwapNoMaster>
 	<APMP_PhaseSwapMasterAway>{MASTER_labelShort} is not on this map.</APMP_PhaseSwapMasterAway>
 	<APMP_PhaseSwapOutOfRange>{MASTER_labelShort} is out of phase swap range.</APMP_PhaseSwapOutOfRange>
+	<APMP_ArkRelease>Release {PAWN_labelShort}</APMP_ArkRelease>
+	<APMP_ArkReleaseDesc>Open the chassis and let {PAWN_labelShort} out.</APMP_ArkReleaseDesc>
+	<APMP_ArkSheltering>Sheltering: {PAWN_labelShort}</APMP_ArkSheltering>
+	<APMP_ArkNoChassis>This unit has no ark chassis.</APMP_ArkNoChassis>
+	<APMP_ArkFull>Already sheltering {PAWN_labelShort}.</APMP_ArkFull>
+	<APMP_ArkOnlyPeople>Only people fit in the ark.</APMP_ArkOnlyPeople>
+	<APMP_ArkOnlyFriendly>Only members of the own faction can be sheltered.</APMP_ArkOnlyFriendly>
+	<APMP_HumanityTitle>Humanity</APMP_HumanityTitle>
+	<APMP_HumanityTip>Humanity scale: {VALUE}
+Path: {PATH}
+
+From cold machine protocol (-100) to living self-awareness (+100). Choices in conversations and story decisions move it.</APMP_HumanityTip>
+	<APMP_Path_Hive>Hive</APMP_Path_Hive>
+	<APMP_Path_Symbiosis>Symbiosis</APMP_Path_Symbiosis>
+	<APMP_Path_Humanity>Humanity</APMP_Path_Humanity>
 </LanguageData>

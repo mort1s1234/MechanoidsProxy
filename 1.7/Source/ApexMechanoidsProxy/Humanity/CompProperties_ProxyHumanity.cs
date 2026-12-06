@@ -10,6 +10,12 @@ namespace ApexMechanoidsProxy.Humanity
 
         public int max = 100;
 
+        public int hiveMax = -34;
+
+        public int humanityMin = 34;
+
+        public bool showScale = true;
+
         public CompProperties_ProxyHumanity()
         {
             compClass = typeof(CompProxyHumanity);

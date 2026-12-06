@@ -29,6 +29,10 @@
     <Compile Include="Unit\Patches\Patch_SkillRecord_NoLearning.cs" />
     <Compile Include="Unit\Patches\Patch_ITabPawnSocial_ShowForProxy.cs" />
     <Compile Include="Unit\Patches\Patch_FloatMenuOptionProvider_OpenForProxy.cs" />
+    <Compile Include="Unit\Patches\Patch_FloatMenuOptionProvider_FromThingHackOnly.cs" />
+    <Compile Include="Unit\Patches\Patch_SkillRecord_SocialForProxy.cs" />
+    <Compile Include="Unit\Patches\Patch_RitualRoleAssignments_ProxySpectates.cs" />
+    <Compile Include="Unit\Patches\Patch_RitualRoleAssignments_AddProxyCandidates.cs" />
     <Compile Include="Unit\ProxyLimit.cs" />
     <Compile Include="Unit\RecipeWorker_GestateProxy.cs" />
     <Compile Include="Unit\Patches\Patch_BillMech_OneProxy.cs" />
@@ -39,8 +43,16 @@
     <Compile Include="NeuralLink\Patches\Patch_SkillRequirement_ProxySkill.cs" />
     <Compile Include="Abilities\CompProperties_AbilityPhaseSwap.cs" />
     <Compile Include="Abilities\CompAbilityEffect_PhaseSwap.cs" />
+    <Compile Include="Abilities\CompProperties_AbilityQuantumShift.cs" />
+    <Compile Include="Abilities\CompAbilityEffect_QuantumShift.cs" />
+    <Compile Include="Abilities\CompProperties_ProxyArk.cs" />
+    <Compile Include="Abilities\CompProxyArk.cs" />
+    <Compile Include="Abilities\CompAbilityEffect_Ark.cs" />
+    <Compile Include="ProxyLog.cs" />
     <Compile Include="Humanity\CompProperties_ProxyHumanity.cs" />
     <Compile Include="Humanity\CompProxyHumanity.cs" />
+    <Compile Include="Humanity\ProxyPath.cs" />
+    <Compile Include="Humanity\HumanityGizmo.cs" />
   </ItemGroup>
 
   <ItemGroup>

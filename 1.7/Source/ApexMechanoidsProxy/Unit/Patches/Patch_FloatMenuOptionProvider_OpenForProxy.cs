@@ -11,7 +11,10 @@ namespace ApexMechanoidsProxy.Unit.Patches
     {
         private static readonly HashSet<Type> OpenProviders = new HashSet<Type>
         {
-            typeof(FloatMenuOptionProvider_Equip)
+            typeof(FloatMenuOptionProvider_Equip),
+            typeof(FloatMenuOptionProvider_Trade),
+            typeof(FloatMenuOptionProvider_HackAncientTerminal),
+            typeof(FloatMenuOptionProvider_FromThing)
         };
 
         public static void Postfix(FloatMenuOptionProvider __instance, Pawn pawn, ref bool __result)
@@ -20,7 +23,7 @@ namespace ApexMechanoidsProxy.Unit.Patches
             {
                 return;
             }
-            __result = pawn.IsProxy();
+            __result = pawn.IsProxy() && pawn.health.capacities.CapableOf(PawnCapacityDefOf.Manipulation);
         }
     }
 }

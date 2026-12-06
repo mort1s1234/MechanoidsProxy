@@ -67,10 +67,14 @@
 		</race>
 		<comps>
 			<li Class="ApexMechanoidsProxy.Unit.CompProperties_Proxy" />
+			<li Class="ApexMechanoidsProxy.Abilities.CompProperties_ProxyArk" />
 			<li Class="ApexMechanoidsProxy.Humanity.CompProperties_ProxyHumanity">
 				<start>-30</start>
 				<min>-100</min>
 				<max>100</max>
+				<hiveMax>-34</hiveMax>
+				<humanityMin>34</humanityMin>
+				<showScale>true</showScale>
 			</li>
 		</comps>
 		<modExtensions>

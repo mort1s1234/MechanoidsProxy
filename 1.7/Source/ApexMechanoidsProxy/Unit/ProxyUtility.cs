@@ -8,5 +8,10 @@ namespace ApexMechanoidsProxy.Unit
         {
             return pawn != null && pawn.def == APMP_DefOf.APMP_Mech_Proxy;
         }
+
+        public static bool CountsAsHumanlike(Pawn pawn)
+        {
+            return pawn.RaceProps.Humanlike || pawn.IsProxy();
+        }
     }
 }

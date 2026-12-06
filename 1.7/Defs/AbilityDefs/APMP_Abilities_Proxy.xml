@@ -33,4 +33,74 @@
 		</comps>
 	</AbilityDef>
 
+	<AbilityDef>
+		<defName>APMP_QuantumShift</defName>
+		<label>quantum shift</label>
+		<description>The finished synchronization protocol. The proxy and its master trade places in an instant; the fold releases a pulse that stuns nearby enemies at both ends, refills both shield belts and leaves the pair in quantum sync for a short while.</description>
+		<iconPath>UI/Abilities/MechLongJump</iconPath>
+		<cooldownTicksRange>30000</cooldownTicksRange>
+		<sendMessageOnCooldownComplete>true</sendMessageOnCooldownComplete>
+		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+		<hostile>false</hostile>
+		<targetRequired>false</targetRequired>
+		<displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+		<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<label>quantum shift</label>
+			<drawAimPie>false</drawAimPie>
+			<warmupTime>0</warmupTime>
+			<violent>false</violent>
+			<requireLineOfSight>false</requireLineOfSight>
+			<targetable>false</targetable>
+			<targetParams>
+				<canTargetSelf>true</canTargetSelf>
+			</targetParams>
+			<soundCast>Psycast_Skip_Entry</soundCast>
+		</verbProperties>
+		<comps>
+			<li Class="ApexMechanoidsProxy.Abilities.CompProperties_AbilityQuantumShift">
+				<range>29.9</range>
+				<stunRadius>3.9</stunRadius>
+				<stunTicks>180</stunTicks>
+				<syncHediff>APMP_QuantumSync</syncHediff>
+			</li>
+		</comps>
+	</AbilityDef>
+
+	<AbilityDef>
+		<defName>APMP_Ark</defName>
+		<label>ark</label>
+		<description>Open the wormhole chassis and take a friendly person inside. Time stands still for them there: no hunger, no bleeding, no harm. The proxy lets them out on command, and at once if it goes down.</description>
+		<iconPath>UI/Commands/LoadTransporter</iconPath>
+		<cooldownTicksRange>600</cooldownTicksRange>
+		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+		<hostile>false</hostile>
+		<displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+		<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+		<jobDef>CastAbilityGoToThing</jobDef>
+		<verbProperties>
+			<verbClass>Verb_CastAbilityTouch</verbClass>
+			<label>ark</label>
+			<drawAimPie>false</drawAimPie>
+			<range>-1</range>
+			<warmupTime>1</warmupTime>
+			<violent>false</violent>
+			<requireLineOfSight>false</requireLineOfSight>
+			<targetParams>
+				<canTargetSelf>false</canTargetSelf>
+				<canTargetPawns>true</canTargetPawns>
+				<canTargetHumans>true</canTargetHumans>
+				<canTargetAnimals>false</canTargetAnimals>
+				<canTargetMechs>false</canTargetMechs>
+				<canTargetBuildings>false</canTargetBuildings>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="CompProperties_AbilityEffect">
+				<compClass>ApexMechanoidsProxy.Abilities.CompAbilityEffect_Ark</compClass>
+			</li>
+		</comps>
+	</AbilityDef>
+
 </Defs>

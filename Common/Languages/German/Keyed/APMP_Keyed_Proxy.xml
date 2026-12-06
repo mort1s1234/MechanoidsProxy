@@ -4,4 +4,19 @@
 	<APMP_PhaseSwapNoMaster>Der Proxy hat keinen Meister zum Tauschen.</APMP_PhaseSwapNoMaster>
 	<APMP_PhaseSwapMasterAway>{MASTER_labelShort} ist nicht auf dieser Karte.</APMP_PhaseSwapMasterAway>
 	<APMP_PhaseSwapOutOfRange>{MASTER_labelShort} ist außer Reichweite des Phasentauschs.</APMP_PhaseSwapOutOfRange>
+	<APMP_ArkRelease>{PAWN_labelShort} freilassen</APMP_ArkRelease>
+	<APMP_ArkReleaseDesc>Das Chassis öffnen und {PAWN_labelShort} herauslassen.</APMP_ArkReleaseDesc>
+	<APMP_ArkSheltering>Schützt: {PAWN_labelShort}</APMP_ArkSheltering>
+	<APMP_ArkNoChassis>Diese Einheit hat kein Arche-Chassis.</APMP_ArkNoChassis>
+	<APMP_ArkFull>Schützt bereits {PAWN_labelShort}.</APMP_ArkFull>
+	<APMP_ArkOnlyPeople>Nur Personen passen in die Arche.</APMP_ArkOnlyPeople>
+	<APMP_ArkOnlyFriendly>Nur Mitglieder der eigenen Fraktion können geschützt werden.</APMP_ArkOnlyFriendly>
+	<APMP_HumanityTitle>Menschlichkeit</APMP_HumanityTitle>
+	<APMP_HumanityTip>Menschlichkeits-Skala: {VALUE}
+Pfad: {PATH}
+
+Vom kalten Maschinenprotokoll (-100) bis zum lebendigen Selbstbewusstsein (+100). Entscheidungen in Gesprächen und in der Geschichte verschieben sie.</APMP_HumanityTip>
+	<APMP_Path_Hive>Schwarm</APMP_Path_Hive>
+	<APMP_Path_Symbiosis>Symbiose</APMP_Path_Symbiosis>
+	<APMP_Path_Humanity>Menschlichkeit</APMP_Path_Humanity>
 </LanguageData>
