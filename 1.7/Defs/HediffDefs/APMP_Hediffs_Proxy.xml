@@ -41,4 +41,41 @@
 		</comps>
 	</HediffDef>
 
+	<HediffDef>
+		<defName>APMP_PanopticonLink</defName>
+		<label>panopticon link</label>
+		<description>The hive proxy feeds this mechanoid every enemy position. It aims faster.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(0.6, 0.8, 1)</defaultLabelColor>
+		<isBad>false</isBad>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>1800</disappearsAfterTicks>
+				<showRemainingTime>true</showRemainingTime>
+			</li>
+		</comps>
+		<stages>
+			<li>
+				<statFactors>
+					<AimingDelayFactor>0.7</AimingDelayFactor>
+				</statFactors>
+			</li>
+		</stages>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>APMP_PanopticonMarked</defName>
+		<label>marked by the panopticon</label>
+		<description>A hive proxy has this one in sight. Its position is known to every mech of the swarm.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(0.9, 0.4, 0.4)</defaultLabelColor>
+		<isBad>true</isBad>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>1800</disappearsAfterTicks>
+				<showRemainingTime>true</showRemainingTime>
+			</li>
+		</comps>
+	</HediffDef>
+
 </Defs>

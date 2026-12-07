@@ -53,6 +53,8 @@
     <Compile Include="Abilities\CompProperties_ProxyArk.cs" />
     <Compile Include="Abilities\CompProxyArk.cs" />
     <Compile Include="Abilities\CompAbilityEffect_Ark.cs" />
+    <Compile Include="Abilities\CompProperties_AbilityPanopticon.cs" />
+    <Compile Include="Abilities\CompAbilityEffect_Panopticon.cs" />
     <Compile Include="ProxyLog.cs" />
     <Compile Include="ProxyMod.cs" />
     <Compile Include="ProxySettings.cs" />

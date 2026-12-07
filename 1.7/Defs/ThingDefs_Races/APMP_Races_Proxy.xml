@@ -78,6 +78,9 @@
 				<outcomes>
 					<li>
 						<path>Hive</path>
+						<grantAbilities>
+							<li>APMP_Panopticon</li>
+						</grantAbilities>
 						<commandRange>34.9</commandRange>
 						<malfunctionMtbDays>12</malfunctionMtbDays>
 						<coldPresenceRadius>9.9</coldPresenceRadius>

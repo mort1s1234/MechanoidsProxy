@@ -9,4 +9,7 @@
 	<APMP_Ark.label>Arche</APMP_Ark.label>
 	<APMP_Ark.description>Das Wurmloch-Chassis öffnen und eine befreundete Person aufnehmen. Für sie steht die Zeit dort still: kein Hunger, keine Blutung, kein Schaden. Der Proxy lässt sie auf Befehl heraus, und sofort, wenn er zu Boden geht.</APMP_Ark.description>
 	<APMP_Ark.verbProperties.label>Arche</APMP_Ark.verbProperties.label>
+	<APMP_Panopticon.label>Panoptikum</APMP_Panopticon.label>
+	<APMP_Panopticon.description>Der Proxy wird zum Auge des Schwarms. Jeder Feind auf der Karte wird aufgedeckt und markiert, und die Mechs seiner Kontrollgruppe zielen für kurze Zeit schneller.</APMP_Panopticon.description>
+	<APMP_Panopticon.verbProperties.label>Panoptikum</APMP_Panopticon.verbProperties.label>
 </LanguageData>

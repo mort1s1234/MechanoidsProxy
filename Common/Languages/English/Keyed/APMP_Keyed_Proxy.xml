@@ -41,4 +41,5 @@ From cold machine protocol (-100) to living self-awareness (+100). Choices in co
 	<APMP_AlertProxyWithoutMaster>Proxy without master</APMP_AlertProxyWithoutMaster>
 	<APMP_AlertProxyWithoutMasterDesc>The proxy copies its master's skills through the neural link. Without a master, or with the master on another map, its skills drop to nothing or close to it. Assign a mechanitor or bring the master back</APMP_AlertProxyWithoutMasterDesc>
 	<APMP_ArkNotMaster>{MASTER_labelShort} commands the link and cannot be sheltered.</APMP_ArkNotMaster>
+	<APMP_PanopticonCast>{PAWN_labelShort} opens the panopticon: {COUNT} enemies marked.</APMP_PanopticonCast>
 </LanguageData>

@@ -103,4 +103,33 @@
 		</comps>
 	</AbilityDef>
 
+	<AbilityDef>
+		<defName>APMP_Panopticon</defName>
+		<label>panopticon</label>
+		<description>The proxy becomes the swarm's eye. Every enemy on the map is revealed and marked, and the mechs of its control group aim faster for a short while.</description>
+		<iconPath>UI/Abilities/MechResurrection</iconPath>
+		<cooldownTicksRange>120000</cooldownTicksRange>
+		<targetRequired>false</targetRequired>
+		<hostile>false</hostile>
+		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+		<displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
+		<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+		<verbProperties>
+			<verbClass>Verb_CastAbility</verbClass>
+			<label>panopticon</label>
+			<warmupTime>1</warmupTime>
+			<range>0.9</range>
+			<drawAimPie>false</drawAimPie>
+			<targetParams>
+				<canTargetSelf>true</canTargetSelf>
+			</targetParams>
+		</verbProperties>
+		<comps>
+			<li Class="ApexMechanoidsProxy.Abilities.CompProperties_AbilityPanopticon">
+				<groupHediff>APMP_PanopticonLink</groupHediff>
+				<markHediff>APMP_PanopticonMarked</markHediff>
+			</li>
+		</comps>
+	</AbilityDef>
+
 </Defs>
