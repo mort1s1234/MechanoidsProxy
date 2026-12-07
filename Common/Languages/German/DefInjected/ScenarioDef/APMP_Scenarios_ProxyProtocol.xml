@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<APMP_Scenario_ProxyProtocol.label>Das Proxy-Protokoll</APMP_Scenario_ProxyProtocol.label>
+	<APMP_Scenario_ProxyProtocol.description>Jeder Mechanitor befehligt einen Schwarm. Du hast etwas Näheres gebaut: einen humanoiden Mechanoiden, verdrahtet mit deinem eigenen Geist, der ein Gewehr halten, kopieren kann, was du weißt, und dort steht, wo du stehst. Die Kernwelten nannten ihn eine Abscheulichkeit, also bist du mit deinem Proxy und zwei Arbeitsmechs aufgebrochen, zu einer Randwelt, auf der niemand fragt, was er ist.\n\nHinweis: Da deiner Startfigur einige Fertigkeiten fehlen, ist dies ein schwieriges Szenario.</APMP_Scenario_ProxyProtocol.description>
+	<APMP_Scenario_ProxyProtocol.scenario.summary>Ein Mechanitor, der an ihn gebundene Proxy und zwei Arbeitsmechanoiden.</APMP_Scenario_ProxyProtocol.scenario.summary>
+	<APMP_Scenario_ProxyProtocol.scenario.parts.0.text>Jeder Mechanitor befehligt einen Schwarm. Du hast etwas Näheres gebaut: einen humanoiden Mechanoiden, verdrahtet mit deinem eigenen Geist, der ein Gewehr halten, kopieren kann, was du weißt, und dort steht, wo du stehst.\n\nDie Kernwelten nannten ihn eine Abscheulichkeit, also bist du mit deinem Proxy und zwei Arbeitsmechs aufgebrochen.\n\nJetzt landest du auf einer Randwelt, auf der niemand fragt, was er ist. Was aus ihm wird, liegt an euch beiden.</APMP_Scenario_ProxyProtocol.scenario.parts.0.text>
+</LanguageData>

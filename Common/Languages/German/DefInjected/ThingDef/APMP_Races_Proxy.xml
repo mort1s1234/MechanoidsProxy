@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<APMP_Mech_Proxy.label>Proxy</APMP_Mech_Proxy.label>
+	<APMP_Mech_Proxy.description>Ein humanoider Mechanoid, gebaut, um einem Mechanitor als rechte Hand und neuronaler Stellvertreter zu dienen. Er führt jede Waffe, die für Menschenhände gemacht ist, doch sein Rahmen ist nicht für den Nahkampf gebaut.</APMP_Mech_Proxy.description>
+	<APMP_Mech_Proxy.tools.0.label>linke Faust</APMP_Mech_Proxy.tools.0.label>
+	<APMP_Mech_Proxy.tools.0.labelNoLocation>Faust</APMP_Mech_Proxy.tools.0.labelNoLocation>
+	<APMP_Mech_Proxy.tools.1.label>rechte Faust</APMP_Mech_Proxy.tools.1.label>
+	<APMP_Mech_Proxy.tools.1.labelNoLocation>Faust</APMP_Mech_Proxy.tools.1.labelNoLocation>
+</LanguageData>

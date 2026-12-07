@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<APMP_Proxy.label>Proxy</APMP_Proxy.label>
+	<APMP_Proxy.corePart.parts.0.parts.0.parts.1.customLabel>linker Sichtsensor</APMP_Proxy.corePart.parts.0.parts.0.parts.1.customLabel>
+	<APMP_Proxy.corePart.parts.0.parts.0.parts.2.customLabel>rechter Sichtsensor</APMP_Proxy.corePart.parts.0.parts.0.parts.2.customLabel>
+	<APMP_Proxy.corePart.parts.0.parts.0.parts.3.customLabel>linker Hörsensor</APMP_Proxy.corePart.parts.0.parts.0.parts.3.customLabel>
+	<APMP_Proxy.corePart.parts.0.parts.0.parts.4.customLabel>rechter Hörsensor</APMP_Proxy.corePart.parts.0.parts.0.parts.4.customLabel>
+	<APMP_Proxy.corePart.parts.1.customLabel>linke mechanische Schulter</APMP_Proxy.corePart.parts.1.customLabel>
+	<APMP_Proxy.corePart.parts.1.parts.0.customLabel>linker Arm</APMP_Proxy.corePart.parts.1.parts.0.customLabel>
+	<APMP_Proxy.corePart.parts.1.parts.0.parts.0.customLabel>linke Hand</APMP_Proxy.corePart.parts.1.parts.0.parts.0.customLabel>
+	<APMP_Proxy.corePart.parts.1.parts.0.parts.0.parts.0.customLabel>linker kleiner Finger</APMP_Proxy.corePart.parts.1.parts.0.parts.0.parts.0.customLabel>
+	<APMP_Proxy.corePart.parts.1.parts.0.parts.0.parts.1.customLabel>linker Mittelfinger</APMP_Proxy.corePart.parts.1.parts.0.parts.0.parts.1.customLabel>
+	<APMP_Proxy.corePart.parts.1.parts.0.parts.0.parts.2.customLabel>linker Zeigefinger</APMP_Proxy.corePart.parts.1.parts.0.parts.0.parts.2.customLabel>
+	<APMP_Proxy.corePart.parts.1.parts.0.parts.0.parts.3.customLabel>linker Daumen</APMP_Proxy.corePart.parts.1.parts.0.parts.0.parts.3.customLabel>
+	<APMP_Proxy.corePart.parts.2.customLabel>rechte mechanische Schulter</APMP_Proxy.corePart.parts.2.customLabel>
+	<APMP_Proxy.corePart.parts.2.parts.0.customLabel>rechter Arm</APMP_Proxy.corePart.parts.2.parts.0.customLabel>
+	<APMP_Proxy.corePart.parts.2.parts.0.parts.0.customLabel>rechte Hand</APMP_Proxy.corePart.parts.2.parts.0.parts.0.customLabel>
+	<APMP_Proxy.corePart.parts.2.parts.0.parts.0.parts.0.customLabel>rechter kleiner Finger</APMP_Proxy.corePart.parts.2.parts.0.parts.0.parts.0.customLabel>
+	<APMP_Proxy.corePart.parts.2.parts.0.parts.0.parts.1.customLabel>rechter Mittelfinger</APMP_Proxy.corePart.parts.2.parts.0.parts.0.parts.1.customLabel>
+	<APMP_Proxy.corePart.parts.2.parts.0.parts.0.parts.2.customLabel>rechter Zeigefinger</APMP_Proxy.corePart.parts.2.parts.0.parts.0.parts.2.customLabel>
+	<APMP_Proxy.corePart.parts.2.parts.0.parts.0.parts.3.customLabel>rechter Daumen</APMP_Proxy.corePart.parts.2.parts.0.parts.0.parts.3.customLabel>
+	<APMP_Proxy.corePart.parts.3.customLabel>linkes Bein</APMP_Proxy.corePart.parts.3.customLabel>
+	<APMP_Proxy.corePart.parts.3.parts.0.customLabel>linker Fuß</APMP_Proxy.corePart.parts.3.parts.0.customLabel>
+	<APMP_Proxy.corePart.parts.4.customLabel>rechtes Bein</APMP_Proxy.corePart.parts.4.customLabel>
+	<APMP_Proxy.corePart.parts.4.parts.0.customLabel>rechter Fuß</APMP_Proxy.corePart.parts.4.parts.0.customLabel>
+</LanguageData>

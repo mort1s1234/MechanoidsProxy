@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<APMP_PhaseSwap.label>Phasentausch</APMP_PhaseSwap.label>
+	<APMP_PhaseSwap.description>Den Raum entlang der neuronalen Verbindung falten und augenblicklich mit dem Meister den Platz tauschen. Der Meister muss auf derselben Karte in Reichweite stehen.</APMP_PhaseSwap.description>
+	<APMP_PhaseSwap.verbProperties.label>Phasentausch</APMP_PhaseSwap.verbProperties.label>
+	<APMP_QuantumShift.label>Quantensprung</APMP_QuantumShift.label>
+	<APMP_QuantumShift.description>Das vollendete Synchronisationsprotokoll. Proxy und Meister tauschen augenblicklich den Platz; die Faltung setzt an beiden Enden einen Impuls frei, der nahe Feinde betäubt, beide Schildgürtel auflädt und das Paar für kurze Zeit in Quantensynchronität hält.</APMP_QuantumShift.description>
+	<APMP_QuantumShift.verbProperties.label>Quantensprung</APMP_QuantumShift.verbProperties.label>
+	<APMP_Ark.label>Arche</APMP_Ark.label>
+	<APMP_Ark.description>Das Wurmloch-Chassis öffnen und eine befreundete Person aufnehmen. Für sie steht die Zeit dort still: kein Hunger, keine Blutung, kein Schaden. Der Proxy lässt sie auf Befehl heraus, und sofort, wenn er zu Boden geht.</APMP_Ark.description>
+	<APMP_Ark.verbProperties.label>Arche</APMP_Ark.verbProperties.label>
+</LanguageData>

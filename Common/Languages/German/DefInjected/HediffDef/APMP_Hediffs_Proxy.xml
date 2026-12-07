@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<APMP_QuantumSync.label>Quantensynchronität</APMP_QuantumSync.label>
+	<APMP_QuantumSync.description>Proxy und Meister teilen nach einem Quantensprung einen Rhythmus: schnelleres Zielen, flinkere Füße.</APMP_QuantumSync.description>
+	<APMP_HiveMalfunction.label>Schwarm-Fehlfunktion</APMP_HiveMalfunction.label>
+	<APMP_HiveMalfunction.description>Das Schwarmsignal übertönt den Aufseher. Dieser Mechanoid folgt dem Schwarm, nicht den Befehlen, bis das Signal abklingt.</APMP_HiveMalfunction.description>
+</LanguageData>
