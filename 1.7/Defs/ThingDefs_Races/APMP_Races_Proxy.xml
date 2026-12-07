@@ -75,6 +75,31 @@
 				<hiveMax>-34</hiveMax>
 				<humanityMin>34</humanityMin>
 				<showScale>true</showScale>
+				<outcomes>
+					<li>
+						<path>Hive</path>
+						<commandRange>34.9</commandRange>
+						<malfunctionMtbDays>12</malfunctionMtbDays>
+						<coldPresenceRadius>9.9</coldPresenceRadius>
+					</li>
+					<li>
+						<path>Symbiosis</path>
+						<grantAbilities>
+							<li>APMP_QuantumShift</li>
+						</grantAbilities>
+						<removeAbilities>
+							<li>APMP_PhaseSwap</li>
+						</removeAbilities>
+					</li>
+					<li>
+						<path>Humanity</path>
+						<grantAbilities>
+							<li>APMP_Ark</li>
+						</grantAbilities>
+						<panicMtbHours>6</panicMtbHours>
+						<bleakTalkMtbDays>8</bleakTalkMtbDays>
+					</li>
+				</outcomes>
 			</li>
 		</comps>
 		<modExtensions>

@@ -1,3 +1,4 @@
+using ApexMechanoidsProxy.Humanity;
 using ApexMechanoidsProxy.Unit;
 using RimWorld;
 using UnityEngine;
@@ -39,7 +40,8 @@ namespace ApexMechanoidsProxy.NeuralLink
                 return 1f;
             }
             float distance = master.PositionHeld.DistanceTo(proxy.PositionHeld);
-            float beyond = Mathf.Clamp01((distance - settings.commandRange) / settings.commandRange);
+            float range = Mathf.Max(settings.commandRange, ProxyPathUtility.CommandRangeOf(master));
+            float beyond = Mathf.Clamp01((distance - range) / range);
             return Mathf.Lerp(1f, settings.farFactor, beyond);
         }
     }

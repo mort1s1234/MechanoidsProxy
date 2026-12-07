@@ -55,6 +55,13 @@
     <Compile Include="Humanity\CompProxyHumanity.cs" />
     <Compile Include="Humanity\ProxyPath.cs" />
     <Compile Include="Humanity\HumanityGizmo.cs" />
+    <Compile Include="Humanity\ProxyPathOutcome.cs" />
+    <Compile Include="Humanity\ProxyPathUtility.cs" />
+    <Compile Include="Humanity\Patches\Patch_MechanitorTracker_PathCommandRange.cs" />
+    <Compile Include="Paths\GameComponent_ProxyPaths.cs" />
+    <Compile Include="Paths\PathDrawbacks.cs" />
+    <Compile Include="Paths\ThoughtWorker_HiveColdPresence.cs" />
+    <Compile Include="Paths\Patches\Patch_Pawn_HiveMalfunction.cs" />
   </ItemGroup>
 
   <ItemGroup>

@@ -10,6 +10,12 @@ namespace ApexMechanoidsProxy
 
         public static RecipeDef APMP_GestateProxy;
 
+        public static AbilityDef APMP_Ark;
+
+        public static HediffDef APMP_HiveMalfunction;
+
+        public static ThoughtDef APMP_BleakTalk;
+
         static APMP_DefOf()
         {
             DefOfHelper.EnsureInitializedInCtor(typeof(APMP_DefOf));

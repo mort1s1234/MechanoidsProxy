@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<ThoughtDef>
+		<defName>APMP_HiveColdPresence</defName>
+		<workerClass>ApexMechanoidsProxy.Paths.ThoughtWorker_HiveColdPresence</workerClass>
+		<stages>
+			<li>
+				<label>cold presence</label>
+				<description>The hive proxy is close. It looks through me as if I were a part in a machine.</description>
+				<baseMoodEffect>-4</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+	<ThoughtDef>
+		<defName>APMP_BleakTalk</defName>
+		<durationDays>1.5</durationDays>
+		<stackLimit>2</stackLimit>
+		<stages>
+			<li>
+				<label>bleak talk</label>
+				<description>The proxy talked about how short and fragile our lives are. It meant well. It did not help.</description>
+				<baseMoodEffect>-5</baseMoodEffect>
+			</li>
+		</stages>
+	</ThoughtDef>
+
+</Defs>

@@ -26,4 +26,19 @@
 		</stages>
 	</HediffDef>
 
+	<HediffDef>
+		<defName>APMP_HiveMalfunction</defName>
+		<label>hive malfunction</label>
+		<description>The hive signal drowns out the overseer. This mechanoid follows the swarm, not orders, until the signal fades.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(0.9, 0.4, 0.4)</defaultLabelColor>
+		<isBad>true</isBad>
+		<comps>
+			<li Class="HediffCompProperties_Disappears">
+				<disappearsAfterTicks>2500</disappearsAfterTicks>
+				<showRemainingTime>true</showRemainingTime>
+			</li>
+		</comps>
+	</HediffDef>
+
 </Defs>

@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using RimWorld;
 using UnityEngine;
 using Verse;
 
@@ -7,6 +8,10 @@ namespace ApexMechanoidsProxy.Humanity
     public class CompProxyHumanity : ThingComp
     {
         private int humanity;
+
+        private bool pathChosen;
+
+        private ProxyPath chosenPath;
 
         private HumanityGizmo gizmo;
 
@@ -26,6 +31,15 @@ namespace ApexMechanoidsProxy.Humanity
             }
         }
 
+        public bool PathChosen => pathChosen;
+
+        public ProxyPathOutcome ChosenOutcome => pathChosen ? Props.OutcomeFor(chosenPath) : null;
+
+        public bool HasChosen(ProxyPath path)
+        {
+            return pathChosen && chosenPath == path;
+        }
+
         public override void Initialize(CompProperties props)
         {
             base.Initialize(props);
@@ -37,23 +51,59 @@ namespace ApexMechanoidsProxy.Humanity
             humanity = Mathf.Clamp(humanity + delta, Props.min, Props.max);
         }
 
+        public void ChoosePathByScale()
+        {
+            ChoosePath(Path);
+        }
+
+        public void ChoosePath(ProxyPath path)
+        {
+            if (pathChosen || !(parent is Pawn proxy))
+            {
+                return;
+            }
+            pathChosen = true;
+            chosenPath = path;
+            ProxyPathOutcome outcome = Props.OutcomeFor(path);
+            if (outcome != null && proxy.abilities != null)
+            {
+                outcome.removeAbilities.ForEach(proxy.abilities.RemoveAbility);
+                outcome.grantAbilities.ForEach(proxy.abilities.GainAbility);
+            }
+            Messages.Message("APMP_PathChosen".Translate(proxy.Named("PAWN"), ("APMP_Path_" + path).Translate().Named("PATH")),
+                proxy, MessageTypeDefOf.PositiveEvent);
+        }
+
         public override IEnumerable<Gizmo> CompGetGizmosExtra()
         {
-            if (!Props.showScale || !(parent is Pawn proxy) || !proxy.IsColonyMechPlayerControlled)
+            if (!(parent is Pawn proxy) || !proxy.IsColonyMechPlayerControlled)
             {
                 yield break;
             }
-            if (gizmo == null)
+            if (Props.showScale)
             {
-                gizmo = new HumanityGizmo(this);
+                if (gizmo == null)
+                {
+                    gizmo = new HumanityGizmo(this);
+                }
+                yield return gizmo;
             }
-            yield return gizmo;
+            if (DebugSettings.ShowDevGizmos && !pathChosen)
+            {
+                yield return new Command_Action
+                {
+                    defaultLabel = "DEV: Choose path by scale",
+                    action = ChoosePathByScale
+                };
+            }
         }
 
         public override void PostExposeData()
         {
             base.PostExposeData();
             Scribe_Values.Look(ref humanity, "APMP_humanity", Props.start);
+            Scribe_Values.Look(ref pathChosen, "APMP_pathChosen");
+            Scribe_Values.Look(ref chosenPath, "APMP_chosenPath");
         }
     }
 }

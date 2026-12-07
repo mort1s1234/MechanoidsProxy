@@ -21,4 +21,9 @@ Vom kalten Maschinenprotokoll (-100) bis zum lebendigen Selbstbewusstsein (+100)
 	<APMP_Path_Humanity>Menschlichkeit</APMP_Path_Humanity>
 	<APMP_MechWorkSkillCopied>vom Meister kopiert</APMP_MechWorkSkillCopied>
 	<APMP_MechWorkSkillCopiedDesc>Der Proxy hat keine eigenen Fertigkeiten. Über die neuronale Verbindung nutzt er die Fertigkeitsstufen seines Meisters: voll innerhalb der Befehlsreichweite, weiter weg weniger.</APMP_MechWorkSkillCopiedDesc>
+	<APMP_PathChosen>{PAWN_labelShort} hat sich für einen Pfad entschieden: {PATH}.</APMP_PathChosen>
+	<APMP_HiveMalfunctionStarted>Das Schwarmsignal übersteuert {PAWN_labelShort}. Der Proxy und seine Kontrollgruppe ignorieren eine Weile Befehle.</APMP_HiveMalfunctionStarted>
+	<APMP_ArkPanic>{PAWN_labelShort} gerät in Panik und zieht {TARGET_labelShort} in das Chassis.</APMP_ArkPanic>
+	<APMP_ArkLockedUntilSafe>{PAWN_labelShort} öffnet das Chassis nicht, solange Feinde in der Nähe sind.</APMP_ArkLockedUntilSafe>
+	<APMP_ArkReleasedSafe>Die Gefahr ist vorbei. {PAWN_labelShort} lässt {TARGET_labelShort} heraus.</APMP_ArkReleasedSafe>
 </LanguageData>

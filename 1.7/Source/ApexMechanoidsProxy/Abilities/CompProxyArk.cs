@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using ApexMechanoidsProxy.Humanity;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -11,6 +12,8 @@ namespace ApexMechanoidsProxy.Abilities
         private static readonly Texture2D ReleaseIcon = ContentFinder<Texture2D>.Get("UI/Commands/PodEject");
 
         private ThingOwner<Pawn> innerContainer;
+
+        private bool lockedUntilSafe;
 
         public CompProxyArk()
         {
@@ -40,6 +43,7 @@ namespace ApexMechanoidsProxy.Abilities
             pawn.DeSpawn();
             if (innerContainer.TryAdd(pawn))
             {
+                lockedUntilSafe = PanicsInCombat() && GenHostility.AnyHostileActiveThreatToPlayer(Proxy.MapHeld);
                 return true;
             }
             GenSpawn.Spawn(pawn, Proxy.PositionHeld, Proxy.MapHeld);
@@ -56,7 +60,29 @@ namespace ApexMechanoidsProxy.Abilities
             if (!innerContainer.TryDrop(pawn, Proxy.PositionHeld, map, ThingPlaceMode.Near, out Pawn _))
             {
                 ProxyLog.Error("could not release " + pawn + " from the ark of " + Proxy);
+                return;
             }
+            lockedUntilSafe = false;
+        }
+
+        public void Notify_ThreatChecked(bool threat)
+        {
+            if (!lockedUntilSafe || threat)
+            {
+                return;
+            }
+            Pawn pawn = Sheltered;
+            Release(Proxy.MapHeld);
+            if (pawn != null && Sheltered == null)
+            {
+                Messages.Message("APMP_ArkReleasedSafe".Translate(Proxy.Named("PAWN"), pawn.Named("TARGET")), Proxy, MessageTypeDefOf.NeutralEvent);
+            }
+        }
+
+        private bool PanicsInCombat()
+        {
+            ProxyPathOutcome outcome = ProxyPathUtility.ChosenOutcome(Proxy);
+            return outcome != null && outcome.panicMtbHours > 0f;
         }
 
         public override IEnumerable<Gizmo> CompGetGizmosExtra()
@@ -66,13 +92,18 @@ namespace ApexMechanoidsProxy.Abilities
             {
                 yield break;
             }
-            yield return new Command_Action
+            Command_Action release = new Command_Action
             {
                 defaultLabel = "APMP_ArkRelease".Translate(sheltered.Named("PAWN")),
                 defaultDesc = "APMP_ArkReleaseDesc".Translate(sheltered.Named("PAWN")),
                 icon = ReleaseIcon,
                 action = () => Release(Proxy.MapHeld)
             };
+            if (lockedUntilSafe)
+            {
+                release.Disable("APMP_ArkLockedUntilSafe".Translate(Proxy.Named("PAWN")));
+            }
+            yield return release;
         }
 
         public override string CompInspectStringExtra()
@@ -95,6 +126,7 @@ namespace ApexMechanoidsProxy.Abilities
         {
             base.PostExposeData();
             Scribe_Deep.Look(ref innerContainer, "APMP_arkContainer", this);
+            Scribe_Values.Look(ref lockedUntilSafe, "APMP_arkLockedUntilSafe", false);
         }
     }
 }
