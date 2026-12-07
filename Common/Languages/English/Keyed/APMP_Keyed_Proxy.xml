@@ -19,4 +19,6 @@ From cold machine protocol (-100) to living self-awareness (+100). Choices in co
 	<APMP_Path_Hive>Hive</APMP_Path_Hive>
 	<APMP_Path_Symbiosis>Symbiosis</APMP_Path_Symbiosis>
 	<APMP_Path_Humanity>Humanity</APMP_Path_Humanity>
+	<APMP_MechWorkSkillCopied>copied from the master</APMP_MechWorkSkillCopied>
+	<APMP_MechWorkSkillCopiedDesc>The proxy has no skills of its own. Through the neural link it uses its master's skill levels: fully within command range, less further away.</APMP_MechWorkSkillCopiedDesc>
 </LanguageData>

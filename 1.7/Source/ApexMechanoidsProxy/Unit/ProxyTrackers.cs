@@ -11,6 +11,10 @@ namespace ApexMechanoidsProxy.Unit
             {
                 proxy.story = new Pawn_StoryTracker(proxy);
             }
+            if (proxy.story.bodyType == null)
+            {
+                proxy.story.bodyType = BodyTypeDefOf.Thin;
+            }
             if (proxy.skills == null)
             {
                 proxy.skills = new Pawn_SkillTracker(proxy);

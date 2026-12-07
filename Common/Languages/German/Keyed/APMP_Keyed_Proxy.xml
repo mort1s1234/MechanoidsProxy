@@ -19,4 +19,6 @@ Vom kalten Maschinenprotokoll (-100) bis zum lebendigen Selbstbewusstsein (+100)
 	<APMP_Path_Hive>Schwarm</APMP_Path_Hive>
 	<APMP_Path_Symbiosis>Symbiose</APMP_Path_Symbiosis>
 	<APMP_Path_Humanity>Menschlichkeit</APMP_Path_Humanity>
+	<APMP_MechWorkSkillCopied>vom Meister kopiert</APMP_MechWorkSkillCopied>
+	<APMP_MechWorkSkillCopiedDesc>Der Proxy hat keine eigenen Fertigkeiten. Über die neuronale Verbindung nutzt er die Fertigkeitsstufen seines Meisters: voll innerhalb der Befehlsreichweite, weiter weg weniger.</APMP_MechWorkSkillCopiedDesc>
 </LanguageData>

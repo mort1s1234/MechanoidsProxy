@@ -33,6 +33,7 @@
     <Compile Include="Unit\Patches\Patch_SkillRecord_SocialForProxy.cs" />
     <Compile Include="Unit\Patches\Patch_RitualRoleAssignments_ProxySpectates.cs" />
     <Compile Include="Unit\Patches\Patch_RitualRoleAssignments_AddProxyCandidates.cs" />
+    <Compile Include="Unit\Patches\Patch_ITabPawnGear_ProxyDrop.cs" />
     <Compile Include="Unit\ProxyLimit.cs" />
     <Compile Include="Unit\RecipeWorker_GestateProxy.cs" />
     <Compile Include="Unit\Patches\Patch_BillMech_OneProxy.cs" />
@@ -41,6 +42,7 @@
     <Compile Include="NeuralLink\Patches\Patch_SkillRecord_CopyMasterLevel.cs" />
     <Compile Include="NeuralLink\Patches\Patch_QualityUtility_ProxySkill.cs" />
     <Compile Include="NeuralLink\Patches\Patch_SkillRequirement_ProxySkill.cs" />
+    <Compile Include="NeuralLink\Patches\Patch_MechWorkUtility_ProxySkillLine.cs" />
     <Compile Include="Abilities\CompProperties_AbilityPhaseSwap.cs" />
     <Compile Include="Abilities\CompAbilityEffect_PhaseSwap.cs" />
     <Compile Include="Abilities\CompProperties_AbilityQuantumShift.cs" />
