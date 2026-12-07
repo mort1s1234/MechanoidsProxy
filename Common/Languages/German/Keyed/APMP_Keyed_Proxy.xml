@@ -27,4 +27,12 @@ Vom kalten Maschinenprotokoll (-100) bis zum lebendigen Selbstbewusstsein (+100)
 	<APMP_ArkLockedUntilSafe>{PAWN_labelShort} öffnet das Chassis nicht, solange Feinde in der Nähe sind.</APMP_ArkLockedUntilSafe>
 	<APMP_ArkReleasedSafe>Die Gefahr ist vorbei. {PAWN_labelShort} lässt {TARGET_labelShort} heraus.</APMP_ArkReleasedSafe>
 	<APMP_ProxyNoMelee>kämpft nie im Nahkampf</APMP_ProxyNoMelee>
+	<APMP_Settings_ShowHumanityBar>Menschlichkeitsleiste anzeigen</APMP_Settings_ShowHumanityBar>
+	<APMP_Settings_ShowHumanityBarDesc>Zeigt Menschlichkeitswert und Pfad des Proxys als Leiste neben seinen Knöpfen. Aus hält die Skala verborgen; sie ändert sich trotzdem.</APMP_Settings_ShowHumanityBarDesc>
+	<APMP_Settings_HiveDrawbacks>Nachteile des Schwarms</APMP_Settings_HiveDrawbacks>
+	<APMP_Settings_HiveDrawbacksDesc>Auf dem Schwarmpfad nehmen Fehlfunktionen dem Proxy und seiner Kontrollgruppe die Befehle, und Kolonisten in seiner Nähe verlieren Stimmung.</APMP_Settings_HiveDrawbacksDesc>
+	<APMP_Settings_HumanityDrawbacks>Nachteile der Menschlichkeit</APMP_Settings_HumanityDrawbacks>
+	<APMP_Settings_HumanityDrawbacksDesc>Auf dem Pfad der Menschlichkeit gerät der Proxy im Kampf in Panik und schließt einen Verwundeten in sein Chassis ein, bis die Gefahr vorbei ist, und seine bedrückenden Gespräche senken die Stimmung.</APMP_Settings_HumanityDrawbacksDesc>
+	<APMP_Settings_DrawbackFrequency>Häufigkeit der Nachteile: {0}</APMP_Settings_DrawbackFrequency>
+	<APMP_Settings_DrawbackFrequencyDesc>Wie oft Fehlfunktionen, Panik und bedrückende Gespräche vorkommen. 100 % ist der Standard; 200 % doppelt so oft.</APMP_Settings_DrawbackFrequencyDesc>
 </LanguageData>

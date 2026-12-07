@@ -9,7 +9,7 @@ namespace ApexMechanoidsProxy.Paths
     {
         protected override ThoughtState CurrentStateInternal(Pawn pawn)
         {
-            if (!pawn.Spawned || !pawn.RaceProps.Humanlike)
+            if (!ProxySettings.hiveDrawbacks || !pawn.Spawned || !pawn.RaceProps.Humanlike)
             {
                 return ThoughtState.Inactive;
             }

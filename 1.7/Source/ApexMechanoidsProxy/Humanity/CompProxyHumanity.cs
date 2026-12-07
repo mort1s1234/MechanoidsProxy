@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using ApexMechanoidsProxy.Paths;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -65,13 +66,30 @@ namespace ApexMechanoidsProxy.Humanity
             pathChosen = true;
             chosenPath = path;
             ProxyPathOutcome outcome = Props.OutcomeFor(path);
-            if (outcome != null && proxy.abilities != null)
-            {
-                outcome.removeAbilities.ForEach(proxy.abilities.RemoveAbility);
-                outcome.grantAbilities.ForEach(proxy.abilities.GainAbility);
-            }
+            SwapAbilities(proxy, outcome?.removeAbilities, outcome?.grantAbilities);
             Messages.Message("APMP_PathChosen".Translate(proxy.Named("PAWN"), ("APMP_Path_" + path).Translate().Named("PATH")),
                 proxy, MessageTypeDefOf.PositiveEvent);
+        }
+
+        public void ResetPath()
+        {
+            if (!pathChosen || !(parent is Pawn proxy))
+            {
+                return;
+            }
+            ProxyPathOutcome outcome = ChosenOutcome;
+            SwapAbilities(proxy, outcome?.grantAbilities, outcome?.removeAbilities);
+            pathChosen = false;
+        }
+
+        private static void SwapAbilities(Pawn proxy, List<AbilityDef> remove, List<AbilityDef> grant)
+        {
+            if (proxy.abilities == null)
+            {
+                return;
+            }
+            remove?.ForEach(proxy.abilities.RemoveAbility);
+            grant?.ForEach(proxy.abilities.GainAbility);
         }
 
         public override IEnumerable<Gizmo> CompGetGizmosExtra()
@@ -80,7 +98,7 @@ namespace ApexMechanoidsProxy.Humanity
             {
                 yield break;
             }
-            if (Props.showScale)
+            if (Props.showScale && ProxySettings.showHumanityBar)
             {
                 if (gizmo == null)
                 {
@@ -88,13 +106,13 @@ namespace ApexMechanoidsProxy.Humanity
                 }
                 yield return gizmo;
             }
-            if (DebugSettings.ShowDevGizmos && !pathChosen)
+            if (!DebugSettings.ShowDevGizmos)
             {
-                yield return new Command_Action
-                {
-                    defaultLabel = "DEV: Choose path by scale",
-                    action = ChoosePathByScale
-                };
+                yield break;
+            }
+            foreach (Gizmo dev in ProxyDevGizmos.For(this, proxy))
+            {
+                yield return dev;
             }
         }
 

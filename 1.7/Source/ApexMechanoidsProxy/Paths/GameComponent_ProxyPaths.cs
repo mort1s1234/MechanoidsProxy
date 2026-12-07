@@ -56,9 +56,13 @@ namespace ApexMechanoidsProxy.Paths
             {
                 return;
             }
-            if (Occurs(outcome.malfunctionMtbDays, GenDate.TicksPerDay))
+            if (ProxySettings.hiveDrawbacks && Occurs(outcome.malfunctionMtbDays, GenDate.TicksPerDay))
             {
                 PathDrawbacks.StartHiveMalfunction(proxy);
+            }
+            if (!ProxySettings.humanityDrawbacks)
+            {
+                return;
             }
             if (threat && Occurs(outcome.panicMtbHours, GenDate.TicksPerHour))
             {
@@ -72,7 +76,7 @@ namespace ApexMechanoidsProxy.Paths
 
         private static bool Occurs(float mtb, float mtbUnit)
         {
-            return mtb > 0f && Rand.MTBEventOccurs(mtb, mtbUnit, CheckInterval);
+            return mtb > 0f && Rand.MTBEventOccurs(mtb / ProxySettings.drawbackFrequency, mtbUnit, CheckInterval);
         }
     }
 }

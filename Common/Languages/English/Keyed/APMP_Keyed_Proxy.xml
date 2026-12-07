@@ -27,4 +27,12 @@ From cold machine protocol (-100) to living self-awareness (+100). Choices in co
 	<APMP_ArkLockedUntilSafe>{PAWN_labelShort} will not open the chassis while enemies are near.</APMP_ArkLockedUntilSafe>
 	<APMP_ArkReleasedSafe>The danger has passed. {PAWN_labelShort} lets {TARGET_labelShort} out.</APMP_ArkReleasedSafe>
 	<APMP_ProxyNoMelee>never fights in melee</APMP_ProxyNoMelee>
+	<APMP_Settings_ShowHumanityBar>Show the humanity bar</APMP_Settings_ShowHumanityBar>
+	<APMP_Settings_ShowHumanityBarDesc>Shows the Proxy's humanity value and path as a bar among its buttons. Off keeps the scale hidden; it still changes.</APMP_Settings_ShowHumanityBarDesc>
+	<APMP_Settings_HiveDrawbacks>Hive drawbacks</APMP_Settings_HiveDrawbacks>
+	<APMP_Settings_HiveDrawbacksDesc>On the Hive path, malfunctions take orders away from the Proxy and its control group, and colonists near it lose mood.</APMP_Settings_HiveDrawbacksDesc>
+	<APMP_Settings_HumanityDrawbacks>Humanity drawbacks</APMP_Settings_HumanityDrawbacks>
+	<APMP_Settings_HumanityDrawbacksDesc>On the Humanity path, the Proxy panics in combat and locks a wounded colonist in its chassis until the danger has passed, and its bleak talks lower mood.</APMP_Settings_HumanityDrawbacksDesc>
+	<APMP_Settings_DrawbackFrequency>Drawback frequency: {0}</APMP_Settings_DrawbackFrequency>
+	<APMP_Settings_DrawbackFrequencyDesc>How often malfunctions, panic and bleak talks happen. 100% is the default; 200% is twice as often.</APMP_Settings_DrawbackFrequencyDesc>
 </LanguageData>

@@ -52,6 +52,8 @@
     <Compile Include="Abilities\CompProxyArk.cs" />
     <Compile Include="Abilities\CompAbilityEffect_Ark.cs" />
     <Compile Include="ProxyLog.cs" />
+    <Compile Include="ProxyMod.cs" />
+    <Compile Include="ProxySettings.cs" />
     <Compile Include="Humanity\CompProperties_ProxyHumanity.cs" />
     <Compile Include="Humanity\CompProxyHumanity.cs" />
     <Compile Include="Humanity\ProxyPath.cs" />
@@ -61,6 +63,7 @@
     <Compile Include="Humanity\Patches\Patch_MechanitorTracker_PathCommandRange.cs" />
     <Compile Include="Paths\GameComponent_ProxyPaths.cs" />
     <Compile Include="Paths\PathDrawbacks.cs" />
+    <Compile Include="Paths\ProxyDevGizmos.cs" />
     <Compile Include="Paths\ThoughtWorker_HiveColdPresence.cs" />
     <Compile Include="Paths\Patches\Patch_Pawn_HiveMalfunction.cs" />
   </ItemGroup>

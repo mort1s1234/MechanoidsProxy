@@ -82,7 +82,7 @@ namespace ApexMechanoidsProxy.Abilities
         private bool PanicsInCombat()
         {
             ProxyPathOutcome outcome = ProxyPathUtility.ChosenOutcome(Proxy);
-            return outcome != null && outcome.panicMtbHours > 0f;
+            return ProxySettings.humanityDrawbacks && outcome != null && outcome.panicMtbHours > 0f;
         }
 
         public override IEnumerable<Gizmo> CompGetGizmosExtra()
