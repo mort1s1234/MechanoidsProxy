@@ -39,6 +39,11 @@ namespace ApexMechanoidsProxy.Unit
             }
         }
 
+        public override string CompInspectStringExtra()
+        {
+            return parent is Pawn proxy && proxy.Faction == Faction.OfPlayer ? NeuralLinkUtility.LinkInspectLine(proxy) : null;
+        }
+
         private void RefreshLink()
         {
             int now = Find.TickManager.TicksGame;

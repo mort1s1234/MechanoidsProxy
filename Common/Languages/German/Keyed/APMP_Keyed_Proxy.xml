@@ -35,4 +35,9 @@ Vom kalten Maschinenprotokoll (-100) bis zum lebendigen Selbstbewusstsein (+100)
 	<APMP_Settings_HumanityDrawbacksDesc>Auf dem Pfad der Menschlichkeit gerät der Proxy im Kampf in Panik und schließt einen Verwundeten in sein Chassis ein, bis die Gefahr vorbei ist, und seine bedrückenden Gespräche senken die Stimmung.</APMP_Settings_HumanityDrawbacksDesc>
 	<APMP_Settings_DrawbackFrequency>Häufigkeit der Nachteile: {0}</APMP_Settings_DrawbackFrequency>
 	<APMP_Settings_DrawbackFrequencyDesc>Wie oft Fehlfunktionen, Panik und bedrückende Gespräche vorkommen. 100 % ist der Standard; 200 % doppelt so oft.</APMP_Settings_DrawbackFrequencyDesc>
+	<APMP_LinkNoMaster>Neuronale Verbindung: kein Meister, Fertigkeiten auf 0</APMP_LinkNoMaster>
+	<APMP_LinkMasterAway>Neuronale Verbindung: {FACTOR} ({MASTER_labelShort} ist auf einer anderen Karte)</APMP_LinkMasterAway>
+	<APMP_LinkMasterNear>Neuronale Verbindung: {FACTOR} ({MASTER_labelShort}, {DISTANCE} Felder entfernt)</APMP_LinkMasterNear>
+	<APMP_AlertProxyWithoutMaster>Proxy ohne Meister</APMP_AlertProxyWithoutMaster>
+	<APMP_AlertProxyWithoutMasterDesc>Der Proxy kopiert die Fertigkeiten seines Meisters über die neuronale Verbindung. Ohne Meister oder mit dem Meister auf einer anderen Karte fallen sie auf null oder fast null. Weise einen Mechanitor zu oder hole den Meister zurück</APMP_AlertProxyWithoutMasterDesc>
 </LanguageData>

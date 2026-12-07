@@ -40,6 +40,7 @@
     <Compile Include="Unit\Patches\Patch_BillMech_OneProxy.cs" />
     <Compile Include="NeuralLink\ProxyNeuralLinkExtension.cs" />
     <Compile Include="NeuralLink\NeuralLinkUtility.cs" />
+    <Compile Include="NeuralLink\Alert_ProxyWithoutMaster.cs" />
     <Compile Include="NeuralLink\Patches\Patch_SkillRecord_CopyMasterLevel.cs" />
     <Compile Include="NeuralLink\Patches\Patch_QualityUtility_ProxySkill.cs" />
     <Compile Include="NeuralLink\Patches\Patch_SkillRequirement_ProxySkill.cs" />

@@ -28,6 +28,28 @@ namespace ApexMechanoidsProxy.NeuralLink
             return Mathf.Clamp(Mathf.RoundToInt(masterLevel * link.LinkFactor), 0, SkillRecord.MaxLevel);
         }
 
+        public static bool MasterOnSameMap(Pawn proxy)
+        {
+            Pawn master = proxy.GetOverseer();
+            return master != null && master.MapHeld != null && master.MapHeld == proxy.MapHeld;
+        }
+
+        public static string LinkInspectLine(Pawn proxy)
+        {
+            Pawn master = proxy.GetOverseer();
+            if (master == null)
+            {
+                return "APMP_LinkNoMaster".Translate().Resolve();
+            }
+            string factor = ComputeFactor(proxy, master).ToStringPercent();
+            if (!MasterOnSameMap(proxy))
+            {
+                return "APMP_LinkMasterAway".Translate(factor.Named("FACTOR"), master.Named("MASTER")).Resolve();
+            }
+            int distance = UnityEngine.Mathf.RoundToInt(master.PositionHeld.DistanceTo(proxy.PositionHeld));
+            return "APMP_LinkMasterNear".Translate(factor.Named("FACTOR"), master.Named("MASTER"), distance.Named("DISTANCE")).Resolve();
+        }
+
         public static float ComputeFactor(Pawn proxy, Pawn master)
         {
             ProxyNeuralLinkExtension settings = Settings(proxy);
