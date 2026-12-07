@@ -24,6 +24,8 @@ namespace ApexMechanoidsProxy.Abilities
 
         public Pawn Proxy => (Pawn)parent;
 
+        public bool LockedUntilSafe => lockedUntilSafe && Sheltered != null;
+
         public void GetChildHolders(List<IThingHolder> outChildren)
         {
             ThingOwnerUtility.AppendThingHoldersFromThings(outChildren, GetDirectlyHeldThings());

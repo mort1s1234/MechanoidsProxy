@@ -51,6 +51,10 @@ namespace ApexMechanoidsProxy.Paths
             CompProxyArk ark = proxy.GetComp<CompProxyArk>();
             bool threat = GenHostility.AnyHostileActiveThreatToPlayer(map);
             ark?.Notify_ThreatChecked(threat);
+            if (threat && ark != null && ark.LockedUntilSafe)
+            {
+                PathDrawbacks.FleeWithSheltered(proxy);
+            }
             ProxyPathOutcome outcome = ProxyPathUtility.ChosenOutcome(proxy);
             if (outcome == null || proxy.Downed)
             {

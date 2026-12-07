@@ -2,12 +2,15 @@ using System.Collections.Generic;
 using ApexMechanoidsProxy.Abilities;
 using RimWorld;
 using Verse;
+using Verse.AI;
 
 namespace ApexMechanoidsProxy.Paths
 {
     public static class PathDrawbacks
     {
         private const float HurtHealthBelow = 0.5f;
+
+        private const int FleeDistance = 24;
 
         private static readonly List<Pawn> TmpPawns = new List<Pawn>();
 
@@ -63,6 +66,40 @@ namespace ApexMechanoidsProxy.Paths
             }
             ability.QueueCastingJob(target, target);
             Messages.Message("APMP_ArkPanic".Translate(proxy.Named("PAWN"), target.Named("TARGET")), proxy, MessageTypeDefOf.NegativeEvent);
+        }
+
+        public static void FleeWithSheltered(Pawn proxy)
+        {
+            if (!proxy.Spawned || proxy.Downed || proxy.CurJobDef == JobDefOf.Flee)
+            {
+                return;
+            }
+            Thing danger = FindNearestThreat(proxy);
+            Job flee = danger == null ? null : FleeUtility.FleeJob(proxy, danger, FleeDistance);
+            if (flee != null)
+            {
+                proxy.jobs.StartJob(flee, JobCondition.InterruptForced);
+            }
+        }
+
+        private static Thing FindNearestThreat(Pawn proxy)
+        {
+            Thing nearest = null;
+            float nearestDistSq = float.MaxValue;
+            foreach (IAttackTarget target in proxy.Map.attackTargetsCache.GetPotentialTargetsFor(proxy))
+            {
+                if (!GenHostility.IsActiveThreatToPlayer(target))
+                {
+                    continue;
+                }
+                float distSq = target.Thing.Position.DistanceToSquared(proxy.Position);
+                if (distSq < nearestDistSq)
+                {
+                    nearest = target.Thing;
+                    nearestDistSq = distSq;
+                }
+            }
+            return nearest;
         }
 
         public static void BleakTalk(Pawn proxy, Map map)
