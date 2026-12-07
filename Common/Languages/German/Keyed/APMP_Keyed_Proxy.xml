@@ -26,4 +26,5 @@ Vom kalten Maschinenprotokoll (-100) bis zum lebendigen Selbstbewusstsein (+100)
 	<APMP_ArkPanic>{PAWN_labelShort} gerät in Panik und zieht {TARGET_labelShort} in das Chassis.</APMP_ArkPanic>
 	<APMP_ArkLockedUntilSafe>{PAWN_labelShort} öffnet das Chassis nicht, solange Feinde in der Nähe sind.</APMP_ArkLockedUntilSafe>
 	<APMP_ArkReleasedSafe>Die Gefahr ist vorbei. {PAWN_labelShort} lässt {TARGET_labelShort} heraus.</APMP_ArkReleasedSafe>
+	<APMP_ProxyNoMelee>kämpft nie im Nahkampf</APMP_ProxyNoMelee>
 </LanguageData>

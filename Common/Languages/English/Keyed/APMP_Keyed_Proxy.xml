@@ -26,4 +26,5 @@ From cold machine protocol (-100) to living self-awareness (+100). Choices in co
 	<APMP_ArkPanic>{PAWN_labelShort} panics and pulls {TARGET_labelShort} into its chassis.</APMP_ArkPanic>
 	<APMP_ArkLockedUntilSafe>{PAWN_labelShort} will not open the chassis while enemies are near.</APMP_ArkLockedUntilSafe>
 	<APMP_ArkReleasedSafe>The danger has passed. {PAWN_labelShort} lets {TARGET_labelShort} out.</APMP_ArkReleasedSafe>
+	<APMP_ProxyNoMelee>never fights in melee</APMP_ProxyNoMelee>
 </LanguageData>
