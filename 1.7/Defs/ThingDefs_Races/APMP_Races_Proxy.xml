@@ -48,6 +48,15 @@
 			<body>APMP_Proxy</body>
 			<baseHealthScale>1.2</baseHealthScale>
 			<mechFixedSkillLevel>20</mechFixedSkillLevel>
+			<lifeStageAges Inherit="False">
+				<li>
+					<def>MechanoidFullyFormed</def>
+					<minAge>0</minAge>
+					<soundWounded>Pawn_Mech_Scyther_Wounded</soundWounded>
+					<soundDeath>Pawn_Mech_Scyther_Death</soundDeath>
+					<soundCall>Pawn_Mech_Scyther_Call</soundCall>
+				</li>
+			</lifeStageAges>
 			<mechEnabledWorkTypes>
 				<li>Firefighter</li>
 				<li>Doctor</li>
