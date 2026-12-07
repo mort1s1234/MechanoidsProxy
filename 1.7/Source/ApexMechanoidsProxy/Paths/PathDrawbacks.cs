@@ -19,6 +19,7 @@ namespace ApexMechanoidsProxy.Paths
             TmpPawns.Clear();
             TmpPawns.Add(proxy);
             AddGroupMates(proxy);
+            bool started = false;
             foreach (Pawn pawn in TmpPawns)
             {
                 if (pawn.health.hediffSet.HasHediff(APMP_DefOf.APMP_HiveMalfunction))
@@ -30,8 +31,13 @@ namespace ApexMechanoidsProxy.Paths
                     pawn.drafter.Drafted = false;
                 }
                 pawn.health.AddHediff(APMP_DefOf.APMP_HiveMalfunction);
+                started = true;
             }
             TmpPawns.Clear();
+            if (!started)
+            {
+                return;
+            }
             Messages.Message("APMP_HiveMalfunctionStarted".Translate(proxy.Named("PAWN")), proxy, MessageTypeDefOf.NegativeEvent);
         }
 
@@ -64,6 +70,7 @@ namespace ApexMechanoidsProxy.Paths
             {
                 return;
             }
+            ark.Notify_PanicCast();
             ability.QueueCastingJob(target, target);
             Messages.Message("APMP_ArkPanic".Translate(proxy.Named("PAWN"), target.Named("TARGET")), proxy, MessageTypeDefOf.NegativeEvent);
         }

@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using ApexMechanoidsProxy.Humanity;
 using RimWorld;
 using UnityEngine;
 using Verse;
@@ -14,6 +13,8 @@ namespace ApexMechanoidsProxy.Abilities
         private ThingOwner<Pawn> innerContainer;
 
         private bool lockedUntilSafe;
+
+        private bool panicPending;
 
         public CompProxyArk()
         {
@@ -45,7 +46,8 @@ namespace ApexMechanoidsProxy.Abilities
             pawn.DeSpawn();
             if (innerContainer.TryAdd(pawn))
             {
-                lockedUntilSafe = PanicsInCombat() && GenHostility.AnyHostileActiveThreatToPlayer(Proxy.MapHeld);
+                lockedUntilSafe = panicPending;
+                panicPending = false;
                 return true;
             }
             GenSpawn.Spawn(pawn, Proxy.PositionHeld, Proxy.MapHeld);
@@ -67,8 +69,17 @@ namespace ApexMechanoidsProxy.Abilities
             lockedUntilSafe = false;
         }
 
+        public void Notify_PanicCast()
+        {
+            panicPending = true;
+        }
+
         public void Notify_ThreatChecked(bool threat)
         {
+            if (!threat)
+            {
+                panicPending = false;
+            }
             if (!lockedUntilSafe || threat)
             {
                 return;
@@ -79,12 +90,6 @@ namespace ApexMechanoidsProxy.Abilities
             {
                 Messages.Message("APMP_ArkReleasedSafe".Translate(Proxy.Named("PAWN"), pawn.Named("TARGET")), Proxy, MessageTypeDefOf.NeutralEvent);
             }
-        }
-
-        private bool PanicsInCombat()
-        {
-            ProxyPathOutcome outcome = ProxyPathUtility.ChosenOutcome(Proxy);
-            return ProxySettings.humanityDrawbacks && outcome != null && outcome.panicMtbHours > 0f;
         }
 
         public override IEnumerable<Gizmo> CompGetGizmosExtra()
@@ -124,10 +129,26 @@ namespace ApexMechanoidsProxy.Abilities
             Release(prevMap);
         }
 
+        public override void PostDeSpawn(Map map, DestroyMode mode = DestroyMode.Vanish)
+        {
+            base.PostDeSpawn(map, mode);
+            Release(map);
+        }
+
+        public override void PostDestroy(DestroyMode mode, Map previousMap)
+        {
+            base.PostDestroy(mode, previousMap);
+            Release(previousMap);
+        }
+
         public override void PostExposeData()
         {
             base.PostExposeData();
             Scribe_Deep.Look(ref innerContainer, "APMP_arkContainer", this);
+            if (Scribe.mode == LoadSaveMode.PostLoadInit && innerContainer == null)
+            {
+                innerContainer = new ThingOwner<Pawn>(this, true, LookMode.Deep, false);
+            }
             Scribe_Values.Look(ref lockedUntilSafe, "APMP_arkLockedUntilSafe", false);
         }
     }

@@ -53,6 +53,10 @@ namespace ApexMechanoidsProxy.Abilities
             {
                 return "APMP_ArkOnlyFriendly".Translate();
             }
+            if (pawn == parent.pawn.GetOverseer())
+            {
+                return "APMP_ArkNotMaster".Translate(pawn.Named("MASTER"));
+            }
             if (Ark == null || Ark.Sheltered != null)
             {
                 return false;
