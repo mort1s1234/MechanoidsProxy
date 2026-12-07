@@ -33,6 +33,7 @@
     <Compile Include="Unit\Patches\Patch_SkillRecord_SocialForProxy.cs" />
     <Compile Include="Unit\Patches\Patch_RitualRoleAssignments_ProxySpectates.cs" />
     <Compile Include="Unit\Patches\Patch_RitualRoleAssignments_AddProxyCandidates.cs" />
+    <Compile Include="Unit\Patches\Patch_DialogBeginRitual_ProxyCandidateScope.cs" />
     <Compile Include="Unit\Patches\Patch_ITabPawnGear_ProxyDrop.cs" />
     <Compile Include="Unit\Patches\Patch_FloatMenuUtility_ProxyNoMelee.cs" />
     <Compile Include="Unit\ProxyLimit.cs" />
