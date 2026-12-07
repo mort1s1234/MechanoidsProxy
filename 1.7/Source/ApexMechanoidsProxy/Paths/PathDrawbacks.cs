@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using ApexMechanoidsProxy.Abilities;
+using ApexMechanoidsProxy.Unit;
 using RimWorld;
 using Verse;
 using Verse.AI;
@@ -18,7 +19,7 @@ namespace ApexMechanoidsProxy.Paths
         {
             TmpPawns.Clear();
             TmpPawns.Add(proxy);
-            AddGroupMates(proxy);
+            ProxyUtility.AddSpawnedGroupMates(proxy, TmpPawns);
             bool started = false;
             foreach (Pawn pawn in TmpPawns)
             {
@@ -39,22 +40,6 @@ namespace ApexMechanoidsProxy.Paths
                 return;
             }
             Messages.Message("APMP_HiveMalfunctionStarted".Translate(proxy.Named("PAWN")), proxy, MessageTypeDefOf.NegativeEvent);
-        }
-
-        private static void AddGroupMates(Pawn proxy)
-        {
-            MechanitorControlGroup group = proxy.GetOverseer()?.mechanitor?.GetControlGroup(proxy);
-            if (group == null)
-            {
-                return;
-            }
-            foreach (Pawn mech in group.MechsForReading)
-            {
-                if (mech != proxy && mech.Spawned)
-                {
-                    TmpPawns.Add(mech);
-                }
-            }
         }
 
         public static void PanicShelter(Pawn proxy, Map map, float radius)
