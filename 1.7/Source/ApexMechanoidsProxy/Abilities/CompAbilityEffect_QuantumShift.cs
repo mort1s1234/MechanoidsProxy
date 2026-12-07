@@ -9,6 +9,8 @@ namespace ApexMechanoidsProxy.Abilities
     {
         private static readonly AccessTools.FieldRef<CompShield, float> ShieldEnergy = AccessTools.FieldRefAccess<CompShield, float>("energy");
 
+        private static readonly AccessTools.FieldRef<CompShield, int> ShieldTicksToReset = AccessTools.FieldRefAccess<CompShield, int>("ticksToReset");
+
         private static readonly List<Pawn> TmpStunned = new List<Pawn>();
 
         public new CompProperties_AbilityQuantumShift Props => (CompProperties_AbilityQuantumShift)props;
@@ -60,6 +62,7 @@ namespace ApexMechanoidsProxy.Abilities
                 CompShield shield = apparel.GetComp<CompShield>();
                 if (shield != null)
                 {
+                    ShieldTicksToReset(shield) = -1;
                     ShieldEnergy(shield) = apparel.GetStatValue(StatDefOf.EnergyShieldEnergyMax);
                 }
             }
