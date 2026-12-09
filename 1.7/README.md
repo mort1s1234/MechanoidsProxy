@@ -17,6 +17,9 @@ portraits, voice lines and translations shared across versions live in `Common/`
 
 Optional: Apex Mechanoids. When active, its Apex Mechtech research comes before the Proxy research.
 
+Not supported: Combat Extended. It widens every mechanitor's command range to 43.9 cells, so the
+Proxy keeps its master's full skills much further away and the Hive path's wider range adds nothing.
+
 ## Building
 
 `1.7/Source/ApexMechanoidsProxy/ApexMechanoidsProxy.csproj` writes `ApexMechanoidsProxy.dll` to
