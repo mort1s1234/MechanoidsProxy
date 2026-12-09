@@ -78,6 +78,7 @@
 		<hostile>false</hostile>
 		<displayGizmoWhileUndrafted>true</displayGizmoWhileUndrafted>
 		<disableGizmoWhileUndrafted>false</disableGizmoWhileUndrafted>
+		<jobDef>CastAbilityOnThingMelee</jobDef>
 		<verbProperties>
 			<verbClass>Verb_CastAbilityTouch</verbClass>
 			<label>ark</label>
