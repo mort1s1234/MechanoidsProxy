@@ -14,14 +14,6 @@
 			<CarryingCapacity>75</CarryingCapacity>
 			<WorkSpeedGlobal>1</WorkSpeedGlobal>
 		</statBases>
-		<inspectorTabs>
-			<li>ITab_Pawn_Character</li>
-			<li>ITab_Pawn_Log</li>
-			<li>ITab_Pawn_Gear</li>
-			<li>ITab_Pawn_Social</li>
-			<li>ITab_Pawn_Needs</li>
-			<li>ITab_Pawn_Health</li>
-		</inspectorTabs>
 		<tools>
 			<li>
 				<label>left fist</label>
