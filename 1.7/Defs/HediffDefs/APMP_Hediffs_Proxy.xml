@@ -78,4 +78,63 @@
 		</comps>
 	</HediffDef>
 
+	<HediffDef>
+		<defName>APMP_NeuralLink</defName>
+		<label>neural link</label>
+		<description>This proxy's master shares their skill through the link: skills and allowed work follow the master. On another map the signal grows weaker.</description>
+		<hediffClass>ApexMechanoidsProxy.NeuralLink.Hediff_NeuralLink</hediffClass>
+		<defaultLabelColor>(0.6, 0.8, 1)</defaultLabelColor>
+		<isBad>false</isBad>
+		<maxSeverity>1</maxSeverity>
+	</HediffDef>
+
+	<HediffDef>
+		<defName>APMP_ProxyInterference</defName>
+		<label>proxy interference</label>
+		<description>Several proxies share one master. Their signals disturb each other: every proxy gets weaker skills, and everyone linked loses consciousness.</description>
+		<hediffClass>HediffWithComps</hediffClass>
+		<defaultLabelColor>(0.9, 0.6, 0.4)</defaultLabelColor>
+		<isBad>true</isBad>
+		<comps>
+			<li Class="ApexMechanoidsProxy.NeuralLink.HediffCompProperties_ProxyInterference" />
+		</comps>
+		<stages>
+			<li>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<offset>-0.1</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>3</minSeverity>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<offset>-0.2</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>4</minSeverity>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<offset>-0.3</offset>
+					</li>
+				</capMods>
+			</li>
+			<li>
+				<minSeverity>5</minSeverity>
+				<capMods>
+					<li>
+						<capacity>Consciousness</capacity>
+						<offset>-0.4</offset>
+					</li>
+				</capMods>
+			</li>
+		</stages>
+	</HediffDef>
+
 </Defs>

@@ -14,6 +14,10 @@ namespace ApexMechanoidsProxy
 
         public static HediffDef APMP_HiveMalfunction;
 
+        public static HediffDef APMP_NeuralLink;
+
+        public static HediffDef APMP_ProxyInterference;
+
         public static ThoughtDef APMP_BleakTalk;
 
         static APMP_DefOf()

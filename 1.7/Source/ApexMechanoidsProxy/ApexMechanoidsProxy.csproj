@@ -37,9 +37,6 @@
     <Compile Include="Unit\Patches\Patch_DialogBeginRitual_ProxyCandidateScope.cs" />
     <Compile Include="Unit\Patches\Patch_ITabPawnGear_ProxyDrop.cs" />
     <Compile Include="Unit\Patches\Patch_FloatMenuUtility_ProxyNoMelee.cs" />
-    <Compile Include="Unit\ProxyLimit.cs" />
-    <Compile Include="Unit\RecipeWorker_GestateProxy.cs" />
-    <Compile Include="Unit\Patches\Patch_BillMech_OneProxy.cs" />
     <Compile Include="NeuralLink\ProxyNeuralLinkExtension.cs" />
     <Compile Include="NeuralLink\NeuralLinkUtility.cs" />
     <Compile Include="NeuralLink\Alert_ProxyWithoutMaster.cs" />
@@ -47,6 +44,11 @@
     <Compile Include="NeuralLink\Patches\Patch_QualityUtility_ProxySkill.cs" />
     <Compile Include="NeuralLink\Patches\Patch_SkillRequirement_ProxySkill.cs" />
     <Compile Include="NeuralLink\Patches\Patch_MechWorkUtility_ProxySkillLine.cs" />
+    <Compile Include="NeuralLink\Patches\Patch_Pawn_MirrorMasterWorkTypes.cs" />
+    <Compile Include="NeuralLink\NeuralLinkHediffs.cs" />
+    <Compile Include="NeuralLink\Hediff_NeuralLink.cs" />
+    <Compile Include="NeuralLink\HediffComp_ProxyInterference.cs" />
+    <Compile Include="NeuralLink\HediffCompProperties_ProxyInterference.cs" />
     <Compile Include="Abilities\CompProperties_AbilityPhaseSwap.cs" />
     <Compile Include="Abilities\CompAbilityEffect_PhaseSwap.cs" />
     <Compile Include="Abilities\CompProperties_AbilityQuantumShift.cs" />

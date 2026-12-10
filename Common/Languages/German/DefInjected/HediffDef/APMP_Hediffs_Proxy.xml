@@ -8,4 +8,8 @@
 	<APMP_PanopticonLink.description>Der Schwarm-Proxy übermittelt diesem Mechanoiden jede Feindposition. Er zielt schneller.</APMP_PanopticonLink.description>
 	<APMP_PanopticonMarked.label>vom Panoptikum markiert</APMP_PanopticonMarked.label>
 	<APMP_PanopticonMarked.description>Ein Schwarm-Proxy hat dieses Ziel im Blick. Seine Position kennt jeder Mech des Schwarms.</APMP_PanopticonMarked.description>
+	<APMP_NeuralLink.label>neuronale Verbindung</APMP_NeuralLink.label>
+	<APMP_NeuralLink.description>Der Meister dieses Proxys teilt sein Können über die Verbindung: Fertigkeiten und erlaubte Arbeiten folgen ihm. Auf einer anderen Karte wird das Signal schwächer.</APMP_NeuralLink.description>
+	<APMP_ProxyInterference.label>Proxy-Interferenz</APMP_ProxyInterference.label>
+	<APMP_ProxyInterference.description>Mehrere Proxys teilen sich einen Meister. Ihre Signale stören einander: jeder Proxy erhält schwächere Fertigkeiten, und alle Beteiligten verlieren Bewusstsein.</APMP_ProxyInterference.description>
 </LanguageData>

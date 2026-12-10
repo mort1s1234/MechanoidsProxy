@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-	<APMP_OnlyOneProxy>Only one proxy can exist at a time.</APMP_OnlyOneProxy>
 	<APMP_PhaseSwapNoMaster>The proxy has no master to swap with.</APMP_PhaseSwapNoMaster>
 	<APMP_PhaseSwapMasterAway>{MASTER_labelShort} is not on this map.</APMP_PhaseSwapMasterAway>
 	<APMP_PhaseSwapOutOfRange>{MASTER_labelShort} is out of phase swap range.</APMP_PhaseSwapOutOfRange>
@@ -36,7 +35,8 @@ From cold machine protocol (-100) to living self-awareness (+100). Choices in co
 	<APMP_Settings_HumanityDrawbacksDesc>On the Humanity path, the Proxy panics in combat and locks a wounded colonist in its chassis until the danger has passed, and its bleak talks lower mood.</APMP_Settings_HumanityDrawbacksDesc>
 	<APMP_Settings_DrawbackFrequency>Drawback frequency: {0}</APMP_Settings_DrawbackFrequency>
 	<APMP_Settings_DrawbackFrequencyDesc>How often malfunctions, panic and bleak talks happen. 100% is the default; 200% is twice as often.</APMP_Settings_DrawbackFrequencyDesc>
-	<APMP_LinkNoMaster>Neural link: no master, skills at 0</APMP_LinkNoMaster>
+	<APMP_LinkNoMaster>Neural link: no master, base skills only</APMP_LinkNoMaster>
+	<APMP_ProxyInterferenceCount>{COUNT} proxies</APMP_ProxyInterferenceCount>
 	<APMP_LinkMasterAway>Neural link: {FACTOR} ({MASTER_labelShort} is on another map)</APMP_LinkMasterAway>
 	<APMP_LinkMasterNear>Neural link: {FACTOR} ({MASTER_labelShort}, {DISTANCE} cells away)</APMP_LinkMasterNear>
 	<APMP_AlertProxyWithoutMaster>Proxy without master</APMP_AlertProxyWithoutMaster>

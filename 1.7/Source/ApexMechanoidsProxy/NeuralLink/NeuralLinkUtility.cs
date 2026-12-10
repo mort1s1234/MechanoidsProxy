@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using ApexMechanoidsProxy.Humanity;
 using ApexMechanoidsProxy.Unit;
 using RimWorld;
@@ -18,14 +19,16 @@ namespace ApexMechanoidsProxy.NeuralLink
         public static int CopiedLevel(SkillRecord proxySkill, bool includeAptitudes)
         {
             Pawn proxy = proxySkill.Pawn;
+            int baseLevel = Settings(proxy).levelWithoutMaster;
             CompProxy link = proxy.GetComp<CompProxy>();
             Pawn master = link?.Master;
             if (master?.skills == null)
             {
-                return Settings(proxy).levelWithoutMaster;
+                return baseLevel;
             }
             int masterLevel = master.skills.GetSkill(proxySkill.def).GetLevel(includeAptitudes);
-            return Mathf.Clamp(Mathf.RoundToInt(masterLevel * link.LinkFactor), 0, SkillRecord.MaxLevel);
+            int copied = Mathf.RoundToInt(masterLevel * link.LinkFactor);
+            return Mathf.Clamp(Mathf.Max(baseLevel, copied), 0, SkillRecord.MaxLevel);
         }
 
         public static bool MasterOnSameMap(Pawn proxy)
@@ -46,11 +49,39 @@ namespace ApexMechanoidsProxy.NeuralLink
             {
                 return "APMP_LinkMasterAway".Translate(factor.Named("FACTOR"), master.Named("MASTER")).Resolve();
             }
-            int distance = UnityEngine.Mathf.RoundToInt(master.PositionHeld.DistanceTo(proxy.PositionHeld));
+            int distance = Mathf.RoundToInt(master.PositionHeld.DistanceTo(proxy.PositionHeld));
             return "APMP_LinkMasterNear".Translate(factor.Named("FACTOR"), master.Named("MASTER"), distance.Named("DISTANCE")).Resolve();
         }
 
         public static float ComputeFactor(Pawn proxy, Pawn master)
+        {
+            return DistanceFactor(proxy, master) * InterferenceFactor(proxy, ProxyCount(master));
+        }
+
+        public static int ProxyCount(Pawn master)
+        {
+            if (master?.mechanitor == null)
+            {
+                return 0;
+            }
+            List<Pawn> overseen = master.mechanitor.OverseenPawns;
+            int livingProxies = 0;
+            for (int proxyIndex = 0; proxyIndex < overseen.Count; proxyIndex++)
+            {
+                if (overseen[proxyIndex].IsProxy() && !overseen[proxyIndex].Dead)
+                {
+                    livingProxies++;
+                }
+            }
+            return livingProxies;
+        }
+
+        private static float InterferenceFactor(Pawn proxy, int proxyCount)
+        {
+            return proxyCount <= 1 ? 1f : Mathf.Pow(Settings(proxy).extraProxyFactor, proxyCount - 1);
+        }
+
+        private static float DistanceFactor(Pawn proxy, Pawn master)
         {
             ProxyNeuralLinkExtension settings = Settings(proxy);
             if (master.MapHeld == null || master.MapHeld != proxy.MapHeld)

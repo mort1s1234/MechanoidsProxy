@@ -8,9 +8,11 @@ namespace ApexMechanoidsProxy.NeuralLink
 
         public float farFactor = 0.5f;
 
-        public float offMapFactor = 0.25f;
+        public float offMapFactor = 0.5f;
 
-        public int levelWithoutMaster;
+        public float extraProxyFactor = 0.8f;
+
+        public int levelWithoutMaster = 5;
 
         public int refreshTicks = 60;
     }

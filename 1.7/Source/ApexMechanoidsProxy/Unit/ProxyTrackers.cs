@@ -19,6 +19,10 @@ namespace ApexMechanoidsProxy.Unit
             {
                 proxy.skills = new Pawn_SkillTracker(proxy);
             }
+            if (proxy.interactions == null)
+            {
+                proxy.interactions = new Pawn_InteractionsTracker(proxy);
+            }
         }
     }
 }

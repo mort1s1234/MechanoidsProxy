@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-	<APMP_OnlyOneProxy>Es kann immer nur einen Proxy geben.</APMP_OnlyOneProxy>
 	<APMP_PhaseSwapNoMaster>Der Proxy hat keinen Meister zum Tauschen.</APMP_PhaseSwapNoMaster>
 	<APMP_PhaseSwapMasterAway>{MASTER_labelShort} ist nicht auf dieser Karte.</APMP_PhaseSwapMasterAway>
 	<APMP_PhaseSwapOutOfRange>{MASTER_labelShort} ist außer Reichweite des Phasentauschs.</APMP_PhaseSwapOutOfRange>
@@ -36,7 +35,8 @@ Vom kalten Maschinenprotokoll (-100) bis zum lebendigen Selbstbewusstsein (+100)
 	<APMP_Settings_HumanityDrawbacksDesc>Auf dem Pfad der Menschlichkeit gerät der Proxy im Kampf in Panik und schließt einen Verwundeten in sein Chassis ein, bis die Gefahr vorbei ist, und seine bedrückenden Gespräche senken die Stimmung.</APMP_Settings_HumanityDrawbacksDesc>
 	<APMP_Settings_DrawbackFrequency>Häufigkeit der Nachteile: {0}</APMP_Settings_DrawbackFrequency>
 	<APMP_Settings_DrawbackFrequencyDesc>Wie oft Fehlfunktionen, Panik und bedrückende Gespräche vorkommen. 100 % ist der Standard; 200 % doppelt so oft.</APMP_Settings_DrawbackFrequencyDesc>
-	<APMP_LinkNoMaster>Neuronale Verbindung: kein Meister, Fertigkeiten auf 0</APMP_LinkNoMaster>
+	<APMP_LinkNoMaster>Neuronale Verbindung: kein Meister, nur Grundfertigkeiten</APMP_LinkNoMaster>
+	<APMP_ProxyInterferenceCount>{COUNT} Proxys</APMP_ProxyInterferenceCount>
 	<APMP_LinkMasterAway>Neuronale Verbindung: {FACTOR} ({MASTER_labelShort} ist auf einer anderen Karte)</APMP_LinkMasterAway>
 	<APMP_LinkMasterNear>Neuronale Verbindung: {FACTOR} ({MASTER_labelShort}, {DISTANCE} Felder entfernt)</APMP_LinkMasterNear>
 	<APMP_AlertProxyWithoutMaster>Proxy ohne Meister</APMP_AlertProxyWithoutMaster>

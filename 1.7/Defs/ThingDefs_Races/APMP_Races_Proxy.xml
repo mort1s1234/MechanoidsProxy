@@ -64,6 +64,7 @@
 				<li>Hauling</li>
 				<li>Cleaning</li>
 				<li>Research</li>
+				<li>Handling</li>
 			</mechEnabledWorkTypes>
 		</race>
 		<comps>
@@ -110,8 +111,9 @@
 			<li Class="ApexMechanoidsProxy.NeuralLink.ProxyNeuralLinkExtension">
 				<commandRange>24.9</commandRange>
 				<farFactor>0.5</farFactor>
-				<offMapFactor>0.25</offMapFactor>
-				<levelWithoutMaster>0</levelWithoutMaster>
+				<offMapFactor>0.5</offMapFactor>
+				<extraProxyFactor>0.8</extraProxyFactor>
+				<levelWithoutMaster>5</levelWithoutMaster>
 				<refreshTicks>60</refreshTicks>
 			</li>
 		</modExtensions>

@@ -2,7 +2,7 @@
 
 Apex Mechanoids Proxy adds the Proxy, a humanoid mechanoid that serves a mechanitor as its right
 hand and neural proxy. Start with one in the scenario The Proxy Protocol, or gestate one after the
-proxy protocol research; a colony has one Proxy at most. It uses any humanlike weapon, copies its
+proxy protocol research; several Proxies on one mechanitor weaken each other. It uses any humanlike weapon, copies its
 master's skills while near them, swaps places with them, and grows through a visual novel story
 into one of three final builds.
 
