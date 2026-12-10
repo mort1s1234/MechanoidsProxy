@@ -71,6 +71,7 @@
     <Compile Include="Paths\ProxyDevGizmos.cs" />
     <Compile Include="Paths\ThoughtWorker_HiveColdPresence.cs" />
     <Compile Include="Paths\Patches\Patch_Pawn_HiveMalfunction.cs" />
+    <Compile Include="Paths\Patches\Patch_MechanitorUtility_HiveMalfunction.cs" />
   </ItemGroup>
 
   <ItemGroup>

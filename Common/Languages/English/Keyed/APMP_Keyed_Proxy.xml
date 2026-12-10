@@ -23,6 +23,7 @@ From cold machine protocol (-100) to living self-awareness (+100). Choices in co
 	<APMP_MechWorkSkillCopiedDesc>The proxy has no skills of its own. Through the neural link it uses its master's skill levels: fully within command range, less further away.</APMP_MechWorkSkillCopiedDesc>
 	<APMP_PathChosen>{PAWN_labelShort} has settled on a path: {PATH}.</APMP_PathChosen>
 	<APMP_HiveMalfunctionStarted>The hive signal overrides {PAWN_labelShort}. It and its control group ignore orders for a while.</APMP_HiveMalfunctionStarted>
+	<APMP_HiveMalfunctionNoDraft>The hive signal overrides {PAWN_labelShort}; it ignores orders until the signal fades.</APMP_HiveMalfunctionNoDraft>
 	<APMP_ArkPanic>{PAWN_labelShort} panics and pulls {TARGET_labelShort} into its chassis.</APMP_ArkPanic>
 	<APMP_ArkLockedUntilSafe>{PAWN_labelShort} will not open the chassis while enemies are near.</APMP_ArkLockedUntilSafe>
 	<APMP_ArkReleasedSafe>The danger has passed. {PAWN_labelShort} lets {TARGET_labelShort} out.</APMP_ArkReleasedSafe>
