@@ -6,6 +6,7 @@
 		<label>proxy</label>
 		<race>APMP_Mech_Proxy</race>
 		<combatPower>250</combatPower>
+		<allowInMechClusters>false</allowInMechClusters>
 		<canMeleeAttack>false</canMeleeAttack>
 		<destroyGearOnDrop>false</destroyGearOnDrop>
 		<weaponMoney>0~0</weaponMoney>
