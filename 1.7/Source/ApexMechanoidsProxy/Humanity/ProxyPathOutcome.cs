@@ -13,6 +13,10 @@ namespace ApexMechanoidsProxy.Humanity
 
         public float commandRange;
 
+        public float relayRange;
+
+        public float relayRangeOffMap;
+
         public float malfunctionMtbDays;
 
         public float coldPresenceRadius;

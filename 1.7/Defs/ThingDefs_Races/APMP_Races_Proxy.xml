@@ -84,6 +84,8 @@
 							<li>APMP_Panopticon</li>
 						</grantAbilities>
 						<commandRange>34.9</commandRange>
+						<relayRange>19.4</relayRange>
+						<relayRangeOffMap>7.9</relayRangeOffMap>
 						<malfunctionMtbDays>12</malfunctionMtbDays>
 						<coldPresenceRadius>9.9</coldPresenceRadius>
 					</li>

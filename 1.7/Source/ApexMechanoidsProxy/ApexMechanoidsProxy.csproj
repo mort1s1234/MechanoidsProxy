@@ -74,6 +74,8 @@
     <Compile Include="Paths\ThoughtWorker_HiveColdPresence.cs" />
     <Compile Include="Paths\Patches\Patch_Pawn_HiveMalfunction.cs" />
     <Compile Include="Paths\Patches\Patch_MechanitorUtility_HiveMalfunction.cs" />
+    <Compile Include="Paths\Patches\Patch_MechanitorUtility_HiveRelay.cs" />
+    <Compile Include="Paths\HiveRelay.cs" />
   </ItemGroup>
 
   <ItemGroup>

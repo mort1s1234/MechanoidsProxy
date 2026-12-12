@@ -92,6 +92,15 @@ namespace ApexMechanoidsProxy.Humanity
             grant?.ForEach(proxy.abilities.GainAbility);
         }
 
+        public override void PostDraw()
+        {
+            base.PostDraw();
+            if (parent is Pawn proxy && HasChosen(ProxyPath.Hive))
+            {
+                HiveRelay.DrawRing(proxy);
+            }
+        }
+
         public override IEnumerable<Gizmo> CompGetGizmosExtra()
         {
             if (!(parent is Pawn proxy) || !proxy.IsColonyMechPlayerControlled)
