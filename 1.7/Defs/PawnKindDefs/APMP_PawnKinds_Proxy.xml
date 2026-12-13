@@ -20,6 +20,20 @@
 			<li>
 				<bodyGraphicData>
 					<texPath>APMP/Proxy/Proxy</texPath>
+					<maskPath>APMP/Proxy/Mech_Proxy</maskPath>
+					<shaderType>CutoutWithOverlay</shaderType>
+					<graphicClass>Graphic_Multi</graphicClass>
+					<drawSize>1.5</drawSize>
+					<shadowData>
+						<volume>(0.4, 0.8, 0.4)</volume>
+					</shadowData>
+				</bodyGraphicData>
+			</li>
+			<li>
+				<bodyGraphicData>
+					<texPath>APMP/Proxy/ProxyAncient</texPath>
+					<maskPath>APMP/Proxy/Mech_Proxy</maskPath>
+					<shaderType>CutoutWithOverlay</shaderType>
 					<graphicClass>Graphic_Multi</graphicClass>
 					<drawSize>1.5</drawSize>
 					<shadowData>
