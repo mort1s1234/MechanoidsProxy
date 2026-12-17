@@ -19,9 +19,6 @@ namespace ApexMechanoidsProxy
         {
             Listing_Standard listing = new Listing_Standard();
             listing.Begin(inRect);
-            listing.CheckboxLabeled("APMP_Settings_ShowHumanityBar".Translate(), ref ProxySettings.showHumanityBar,
-                "APMP_Settings_ShowHumanityBarDesc".Translate());
-            listing.GapLine();
             listing.CheckboxLabeled("APMP_Settings_HiveDrawbacks".Translate(), ref ProxySettings.hiveDrawbacks,
                 "APMP_Settings_HiveDrawbacksDesc".Translate());
             listing.CheckboxLabeled("APMP_Settings_HumanityDrawbacks".Translate(), ref ProxySettings.humanityDrawbacks,

@@ -7,7 +7,6 @@ namespace ApexMechanoidsProxy.Unit
     {
         public static void EnsureBioTrackers(Pawn proxy)
         {
-            // A story tracker shows the Bio tab, and its character card reads pawn.Name without a null check.
             if (proxy.Name == null)
             {
                 proxy.Name = new NameSingle(proxy.KindLabel.CapitalizeFirst());

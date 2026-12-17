@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/RimNovelFramework.NovelStoryDef[defName="APMP_Proxy"]/initialAlignment</xpath>
+		<nomatch Class="PatchOperationConditional">
+			<xpath>Defs/RimNovelFramework.NovelStoryDef[defName="APMP_Proxy"]</xpath>
+			<match Class="PatchOperationAdd">
+				<xpath>Defs/RimNovelFramework.NovelStoryDef[defName="APMP_Proxy"]</xpath>
+				<value>
+					<initialAlignment>-30</initialAlignment>
+				</value>
+			</match>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/RimNovelFramework.NovelDialogueDef[defName="APMP_Ending_Route_Hive"]/options/li[textKey="APMP_Ending_Confirm_Opt"]</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/RimNovelFramework.NovelDialogueDef[defName="APMP_Ending_Route_Hive"]/options/li[textKey="APMP_Ending_Confirm_Opt"]</xpath>
+			<value>
+				<setDialogueFlag>APMP_PathChosen_Hive</setDialogueFlag>
+			</value>
+		</match>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/RimNovelFramework.NovelDialogueDef[defName="APMP_Ending_Route_Symbiosis"]/options/li[textKey="APMP_Ending_Confirm_Opt"]</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/RimNovelFramework.NovelDialogueDef[defName="APMP_Ending_Route_Symbiosis"]/options/li[textKey="APMP_Ending_Confirm_Opt"]</xpath>
+			<value>
+				<setDialogueFlag>APMP_PathChosen_Symbiosis</setDialogueFlag>
+			</value>
+		</match>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/RimNovelFramework.NovelDialogueDef[defName="APMP_Ending_Route_Humanity"]/options/li[textKey="APMP_Ending_Confirm_Opt"]</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/RimNovelFramework.NovelDialogueDef[defName="APMP_Ending_Route_Humanity"]/options/li[textKey="APMP_Ending_Confirm_Opt"]</xpath>
+			<value>
+				<setDialogueFlag>APMP_PathChosen_Humanity</setDialogueFlag>
+			</value>
+		</match>
+	</Operation>
+
+</Patch>

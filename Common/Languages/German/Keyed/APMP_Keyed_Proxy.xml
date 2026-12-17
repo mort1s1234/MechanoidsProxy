@@ -10,11 +10,6 @@
 	<APMP_ArkFull>Schützt bereits {PAWN_labelShort}.</APMP_ArkFull>
 	<APMP_ArkOnlyPeople>Nur Personen passen in die Arche.</APMP_ArkOnlyPeople>
 	<APMP_ArkOnlyFriendly>Nur Mitglieder der eigenen Fraktion können geschützt werden.</APMP_ArkOnlyFriendly>
-	<APMP_HumanityTitle>Menschlichkeit</APMP_HumanityTitle>
-	<APMP_HumanityTip>Menschlichkeits-Skala: {VALUE}
-Pfad: {PATH}
-
-Vom kalten Maschinenprotokoll (-100) bis zum lebendigen Selbstbewusstsein (+100). Entscheidungen in Gesprächen und in der Geschichte verschieben sie.</APMP_HumanityTip>
 	<APMP_Path_Hive>Schwarm</APMP_Path_Hive>
 	<APMP_Path_Symbiosis>Symbiose</APMP_Path_Symbiosis>
 	<APMP_Path_Humanity>Menschlichkeit</APMP_Path_Humanity>
@@ -27,8 +22,6 @@ Vom kalten Maschinenprotokoll (-100) bis zum lebendigen Selbstbewusstsein (+100)
 	<APMP_ArkLockedUntilSafe>{PAWN_labelShort} öffnet das Chassis nicht, solange Feinde in der Nähe sind.</APMP_ArkLockedUntilSafe>
 	<APMP_ArkReleasedSafe>Die Gefahr ist vorbei. {PAWN_labelShort} lässt {TARGET_labelShort} heraus.</APMP_ArkReleasedSafe>
 	<APMP_ProxyNoMelee>kämpft nie im Nahkampf</APMP_ProxyNoMelee>
-	<APMP_Settings_ShowHumanityBar>Menschlichkeitsleiste anzeigen</APMP_Settings_ShowHumanityBar>
-	<APMP_Settings_ShowHumanityBarDesc>Zeigt Menschlichkeitswert und Pfad des Proxys als Leiste neben seinen Knöpfen. Aus hält die Skala verborgen; sie ändert sich trotzdem.</APMP_Settings_ShowHumanityBarDesc>
 	<APMP_Settings_HiveDrawbacks>Nachteile des Schwarms</APMP_Settings_HiveDrawbacks>
 	<APMP_Settings_HiveDrawbacksDesc>Auf dem Schwarmpfad nehmen Fehlfunktionen dem Proxy und seiner Kontrollgruppe die Befehle, und Kolonisten in seiner Nähe verlieren Stimmung.</APMP_Settings_HiveDrawbacksDesc>
 	<APMP_Settings_HumanityDrawbacks>Nachteile der Menschlichkeit</APMP_Settings_HumanityDrawbacks>

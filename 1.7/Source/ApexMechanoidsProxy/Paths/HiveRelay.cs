@@ -5,8 +5,6 @@ using Verse;
 
 namespace ApexMechanoidsProxy.Paths
 {
-    // A Hive proxy relays its mechanitor's commands like an Apex boss: every mech of the same
-    // mechanitor near it can be commanded, also while the mechanitor is on another map.
     public static class HiveRelay
     {
         public static float RangeOf(Pawn proxy)

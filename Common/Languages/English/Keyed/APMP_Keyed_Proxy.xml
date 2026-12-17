@@ -10,11 +10,6 @@
 	<APMP_ArkFull>Already sheltering {PAWN_labelShort}.</APMP_ArkFull>
 	<APMP_ArkOnlyPeople>Only people fit in the ark.</APMP_ArkOnlyPeople>
 	<APMP_ArkOnlyFriendly>Only members of the own faction can be sheltered.</APMP_ArkOnlyFriendly>
-	<APMP_HumanityTitle>Humanity</APMP_HumanityTitle>
-	<APMP_HumanityTip>Humanity scale: {VALUE}
-Path: {PATH}
-
-From cold machine protocol (-100) to living self-awareness (+100). Choices in conversations and story decisions move it.</APMP_HumanityTip>
 	<APMP_Path_Hive>Hive</APMP_Path_Hive>
 	<APMP_Path_Symbiosis>Symbiosis</APMP_Path_Symbiosis>
 	<APMP_Path_Humanity>Humanity</APMP_Path_Humanity>
@@ -27,8 +22,6 @@ From cold machine protocol (-100) to living self-awareness (+100). Choices in co
 	<APMP_ArkLockedUntilSafe>{PAWN_labelShort} will not open the chassis while enemies are near.</APMP_ArkLockedUntilSafe>
 	<APMP_ArkReleasedSafe>The danger has passed. {PAWN_labelShort} lets {TARGET_labelShort} out.</APMP_ArkReleasedSafe>
 	<APMP_ProxyNoMelee>never fights in melee</APMP_ProxyNoMelee>
-	<APMP_Settings_ShowHumanityBar>Show the humanity bar</APMP_Settings_ShowHumanityBar>
-	<APMP_Settings_ShowHumanityBarDesc>Shows the Proxy's humanity value and path as a bar among its buttons. Off keeps the scale hidden; it still changes.</APMP_Settings_ShowHumanityBarDesc>
 	<APMP_Settings_HiveDrawbacks>Hive drawbacks</APMP_Settings_HiveDrawbacks>
 	<APMP_Settings_HiveDrawbacksDesc>On the Hive path, malfunctions take orders away from the Proxy and its control group, and colonists near it lose mood.</APMP_Settings_HiveDrawbacksDesc>
 	<APMP_Settings_HumanityDrawbacks>Humanity drawbacks</APMP_Settings_HumanityDrawbacks>

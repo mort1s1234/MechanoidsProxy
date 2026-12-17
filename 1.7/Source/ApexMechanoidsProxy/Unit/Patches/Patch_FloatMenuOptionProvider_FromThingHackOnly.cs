@@ -13,7 +13,7 @@ namespace ApexMechanoidsProxy.Unit.Patches
             {
                 return;
             }
-            __result = thing.TryGetComp<CompHackable>() != null;
+            __result = thing.TryGetComp<CompHackable>() != null || ProxyUsables.OffersMechanitorEffect(thing);
         }
     }
 }

@@ -14,6 +14,8 @@ namespace ApexMechanoidsProxy.Unit.Patches
             typeof(FloatMenuOptionProvider_Equip),
             typeof(FloatMenuOptionProvider_Trade),
             typeof(FloatMenuOptionProvider_HackAncientTerminal),
+            typeof(FloatMenuOptionProvider_WorkGivers),
+            typeof(FloatMenuOptionProvider_OpenThing),
             typeof(FloatMenuOptionProvider_FromThing)
         };
 

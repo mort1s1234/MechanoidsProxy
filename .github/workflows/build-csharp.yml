@@ -31,9 +31,16 @@ jobs:
       with:
         dotnet-version: '10.0.x'
 
+    - name: Checkout RimNovel Framework
+      uses: actions/checkout@v4
+      with:
+        repository: mort1s1234/RimNovelFramework
+        path: _deps/RimNovelFramework
+
     - name: Build solution
       run: |
-        dotnet build ./1.7/Source/ApexMechanoidsProxy/ApexMechanoidsProxy.csproj -c Release
+        dotnet build ./1.7/Source/ApexMechanoidsProxy/ApexMechanoidsProxy.csproj -c Release \
+          -p:RimNovelFrameworkDll="$GITHUB_WORKSPACE/_deps/RimNovelFramework/1.7/Assemblies/RimNovelFramework.dll"
 
     - name: Upload assembly
       uses: actions/upload-artifact@v4

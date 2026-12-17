@@ -17,6 +17,7 @@
     <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RimNovelFrameworkDll Condition="'$(RimNovelFrameworkDll)' == ''">$(MSBuildThisFileDirectory)..\..\..\..\RimNovelFramework\1.7\Assemblies\RimNovelFramework.dll</RimNovelFrameworkDll>
   </PropertyGroup>
 
   <ItemGroup>
@@ -31,6 +32,11 @@
     <Compile Include="Unit\Patches\Patch_PawnRelationUtility_ProxyRelations.cs" />
     <Compile Include="Unit\Patches\Patch_FloatMenuOptionProvider_OpenForProxy.cs" />
     <Compile Include="Unit\Patches\Patch_FloatMenuOptionProvider_FromThingHackOnly.cs" />
+    <Compile Include="Unit\Patches\Patch_FloatMenuOptionProviderWorkGivers_ProxyHackOnly.cs" />
+    <Compile Include="Unit\ProxyUsables.cs" />
+    <Compile Include="Unit\Patches\Patch_CompUsable_ProxyUser.cs" />
+    <Compile Include="Unit\Patches\Patch_CompUseEffect_BossgroupByOverseer.cs" />
+    <Compile Include="ModCompat\ApexMechanoidsCompat.cs" />
     <Compile Include="Unit\Patches\Patch_SkillRecord_SocialForProxy.cs" />
     <Compile Include="Unit\Patches\Patch_RitualRoleAssignments_ProxySpectates.cs" />
     <Compile Include="Unit\Patches\Patch_RitualRoleAssignments_AddProxyCandidates.cs" />
@@ -64,7 +70,6 @@
     <Compile Include="Humanity\CompProperties_ProxyHumanity.cs" />
     <Compile Include="Humanity\CompProxyHumanity.cs" />
     <Compile Include="Humanity\ProxyPath.cs" />
-    <Compile Include="Humanity\HumanityGizmo.cs" />
     <Compile Include="Humanity\ProxyPathOutcome.cs" />
     <Compile Include="Humanity\ProxyPathUtility.cs" />
     <Compile Include="Humanity\Patches\Patch_MechanitorTracker_PathCommandRange.cs" />
@@ -76,9 +81,14 @@
     <Compile Include="Paths\Patches\Patch_MechanitorUtility_HiveMalfunction.cs" />
     <Compile Include="Paths\Patches\Patch_MechanitorUtility_HiveRelay.cs" />
     <Compile Include="Paths\HiveRelay.cs" />
+    <Compile Include="Story\ProxyStory.cs" />
   </ItemGroup>
 
   <ItemGroup>
+    <Reference Include="RimNovelFramework">
+      <HintPath>$(RimNovelFrameworkDll)</HintPath>
+      <Private>false</Private>
+    </Reference>
     <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.4995-unstable" />
     <PackageReference Include="Lib.Harmony" Version="3.0.0-rc.4" ExcludeAssets="runtime" PrivateAssets="all" />
   </ItemGroup>

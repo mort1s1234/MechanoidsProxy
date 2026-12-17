@@ -72,18 +72,15 @@
 				<li>Cleaning</li>
 				<li>Research</li>
 				<li>Handling</li>
+				<li>Hunting</li>
+				<li>Warden</li>
+				<li>BasicWorker</li>
 			</mechEnabledWorkTypes>
 		</race>
 		<comps>
 			<li Class="ApexMechanoidsProxy.Unit.CompProperties_Proxy" />
 			<li Class="ApexMechanoidsProxy.Abilities.CompProperties_ProxyArk" />
 			<li Class="ApexMechanoidsProxy.Humanity.CompProperties_ProxyHumanity">
-				<start>-30</start>
-				<min>-100</min>
-				<max>100</max>
-				<hiveMax>-34</hiveMax>
-				<humanityMin>34</humanityMin>
-				<showScale>true</showScale>
 				<outcomes>
 					<li>
 						<path>Hive</path>

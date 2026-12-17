@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using ApexMechanoidsProxy.Abilities;
 using ApexMechanoidsProxy.Humanity;
+using ApexMechanoidsProxy.Story;
 using ApexMechanoidsProxy.Unit;
 using RimWorld;
 using Verse;
@@ -55,6 +56,7 @@ namespace ApexMechanoidsProxy.Paths
             {
                 PathDrawbacks.FleeWithSheltered(proxy);
             }
+            ChoosePathFromStory(proxy);
             ProxyPathOutcome outcome = ProxyPathUtility.ChosenOutcome(proxy);
             if (outcome == null || proxy.Downed)
             {
@@ -75,6 +77,15 @@ namespace ApexMechanoidsProxy.Paths
             if (Occurs(outcome.bleakTalkMtbDays, GenDate.TicksPerDay))
             {
                 PathDrawbacks.BleakTalk(proxy, map);
+            }
+        }
+
+        private static void ChoosePathFromStory(Pawn proxy)
+        {
+            CompProxyHumanity humanity = proxy.GetComp<CompProxyHumanity>();
+            if (humanity != null && !humanity.PathChosen && ProxyStory.TryGetPathChosenInStory(proxy, out ProxyPath path))
+            {
+                humanity.ChoosePath(path);
             }
         }
 

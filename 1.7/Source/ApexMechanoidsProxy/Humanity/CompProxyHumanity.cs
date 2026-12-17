@@ -1,36 +1,18 @@
 using System.Collections.Generic;
 using ApexMechanoidsProxy.Paths;
+using ApexMechanoidsProxy.Story;
 using RimWorld;
-using UnityEngine;
 using Verse;
 
 namespace ApexMechanoidsProxy.Humanity
 {
     public class CompProxyHumanity : ThingComp
     {
-        private int humanity;
-
         private bool pathChosen;
 
         private ProxyPath chosenPath;
 
-        private HumanityGizmo gizmo;
-
         public CompProperties_ProxyHumanity Props => (CompProperties_ProxyHumanity)props;
-
-        public int Humanity => humanity;
-
-        public ProxyPath Path
-        {
-            get
-            {
-                if (humanity <= Props.hiveMax)
-                {
-                    return ProxyPath.Hive;
-                }
-                return humanity >= Props.humanityMin ? ProxyPath.Humanity : ProxyPath.Symbiosis;
-            }
-        }
 
         public bool PathChosen => pathChosen;
 
@@ -41,20 +23,12 @@ namespace ApexMechanoidsProxy.Humanity
             return pathChosen && chosenPath == path;
         }
 
-        public override void Initialize(CompProperties props)
+        public void ChoosePathByHumanity()
         {
-            base.Initialize(props);
-            humanity = Props.start;
-        }
-
-        public void Change(int delta)
-        {
-            humanity = Mathf.Clamp(humanity + delta, Props.min, Props.max);
-        }
-
-        public void ChoosePathByScale()
-        {
-            ChoosePath(Path);
+            if (parent is Pawn proxy)
+            {
+                ChoosePath(ProxyStory.PathByHumanity(proxy));
+            }
         }
 
         public void ChoosePath(ProxyPath path)
@@ -80,6 +54,7 @@ namespace ApexMechanoidsProxy.Humanity
             ProxyPathOutcome outcome = ChosenOutcome;
             SwapAbilities(proxy, outcome?.grantAbilities, outcome?.removeAbilities);
             pathChosen = false;
+            ProxyStory.ClearPathFlags(proxy);
         }
 
         private static void SwapAbilities(Pawn proxy, List<AbilityDef> remove, List<AbilityDef> grant)
@@ -103,19 +78,7 @@ namespace ApexMechanoidsProxy.Humanity
 
         public override IEnumerable<Gizmo> CompGetGizmosExtra()
         {
-            if (!(parent is Pawn proxy) || !proxy.IsColonyMechPlayerControlled)
-            {
-                yield break;
-            }
-            if (Props.showScale && ProxySettings.showHumanityBar)
-            {
-                if (gizmo == null)
-                {
-                    gizmo = new HumanityGizmo(this);
-                }
-                yield return gizmo;
-            }
-            if (!DebugSettings.ShowDevGizmos)
+            if (!DebugSettings.ShowDevGizmos || !(parent is Pawn proxy) || !proxy.IsColonyMechPlayerControlled)
             {
                 yield break;
             }
@@ -128,7 +91,6 @@ namespace ApexMechanoidsProxy.Humanity
         public override void PostExposeData()
         {
             base.PostExposeData();
-            Scribe_Values.Look(ref humanity, "APMP_humanity", Props.start);
             Scribe_Values.Look(ref pathChosen, "APMP_pathChosen");
             Scribe_Values.Look(ref chosenPath, "APMP_chosenPath");
         }
