@@ -19,7 +19,7 @@ namespace ApexMechanoidsProxy.NeuralLink
         public static int CopiedLevel(SkillRecord proxySkill, bool includeAptitudes)
         {
             Pawn proxy = proxySkill.Pawn;
-            int baseLevel = Settings(proxy).levelWithoutMaster;
+            int baseLevel = Settings(proxy).LevelWithoutMaster(proxySkill.def);
             CompProxy link = proxy.GetComp<CompProxy>();
             Pawn master = link?.Master;
             if (master?.skills == null)

@@ -1,3 +1,4 @@
+using RimWorld;
 using Verse;
 
 namespace ApexMechanoidsProxy.NeuralLink
@@ -12,8 +13,15 @@ namespace ApexMechanoidsProxy.NeuralLink
 
         public float extraProxyFactor = 0.8f;
 
-        public int levelWithoutMaster = 5;
+        public int levelWithoutMaster = 3;
+
+        public int combatLevelWithoutMaster = 5;
 
         public int refreshTicks = 60;
+
+        public int LevelWithoutMaster(SkillDef skill)
+        {
+            return skill == SkillDefOf.Shooting || skill == SkillDefOf.Melee ? combatLevelWithoutMaster : levelWithoutMaster;
+        }
     }
 }

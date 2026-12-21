@@ -118,8 +118,9 @@
 				<commandRange>24.9</commandRange>
 				<farFactor>0.5</farFactor>
 				<offMapFactor>0.5</offMapFactor>
-				<extraProxyFactor>0.8</extraProxyFactor>
-				<levelWithoutMaster>5</levelWithoutMaster>
+				<extraProxyFactor>0.65</extraProxyFactor>
+				<levelWithoutMaster>3</levelWithoutMaster>
+				<combatLevelWithoutMaster>5</combatLevelWithoutMaster>
 				<refreshTicks>60</refreshTicks>
 			</li>
 		</modExtensions>
