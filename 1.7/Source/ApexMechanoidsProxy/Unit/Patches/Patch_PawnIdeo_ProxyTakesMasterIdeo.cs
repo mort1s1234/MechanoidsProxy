@@ -21,6 +21,7 @@ namespace ApexMechanoidsProxy.Unit.Patches
             yield return AccessTools.Method(typeof(RitualRoleAssignments), nameof(RitualRoleAssignments.CanEverSpectate));
             yield return AccessTools.Method(typeof(RitualRoleAssignments), nameof(RitualRoleAssignments.PawnNotAssignableReason),
                 new[] { typeof(Pawn), typeof(RitualRole), typeof(Precept_Ritual), typeof(RitualRoleAssignments), typeof(TargetInfo), typeof(bool).MakeByRefType() });
+            yield return AccessTools.Method(typeof(RitualRoleTag), nameof(RitualRoleTag.AppliesToRole));
             yield return AccessTools.Method(typeof(PawnPortraitIconsDrawer), "CalculatePawnPortraitIcons");
             yield return AccessTools.Method(typeof(CharacterCardUtility), "DoTopStack");
             foreach (MethodBase closure in ClosuresOf(typeof(Precept_Ritual), nameof(Precept_Ritual.GetRitualBeginWindow)))

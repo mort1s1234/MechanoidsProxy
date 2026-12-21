@@ -39,7 +39,7 @@
     <Compile Include="ModCompat\ApexMechanoidsCompat.cs" />
     <Compile Include="Unit\Patches\Patch_SkillRecord_SocialForProxy.cs" />
     <Compile Include="Unit\Patches\Patch_RitualRoleAssignments_ProxySpectates.cs" />
-    <Compile Include="Unit\Patches\Patch_RitualRoleAssignments_ProxySpectatorOnly.cs" />
+    <Compile Include="Unit\Patches\Patch_RitualRoleAssignments_ProxySpeakerOrSpectator.cs" />
     <Compile Include="Unit\Patches\Patch_PawnIdeo_ProxyTakesMasterIdeo.cs" />
     <Compile Include="Unit\Patches\Patch_IdeoUIUtility_ProxyPlateWithoutCertainty.cs" />
     <Compile Include="Unit\Patches\Patch_RitualRoleAssignments_AddProxyCandidates.cs" />
