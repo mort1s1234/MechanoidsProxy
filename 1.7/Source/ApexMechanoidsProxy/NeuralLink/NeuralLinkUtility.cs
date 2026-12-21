@@ -88,10 +88,6 @@ namespace ApexMechanoidsProxy.NeuralLink
             {
                 return settings.offMapFactor;
             }
-            if (master.Spawned && master.mechanitor != null && master.mechanitor.CanCommandTo(proxy.PositionHeld))
-            {
-                return 1f;
-            }
             float distance = master.PositionHeld.DistanceTo(proxy.PositionHeld);
             float range = Mathf.Max(settings.commandRange, ProxyPathUtility.CommandRangeOf(master));
             float beyond = Mathf.Clamp01((distance - range) / range);

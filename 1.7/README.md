@@ -17,8 +17,8 @@ portraits, voice lines and translations shared across versions live in `Common/`
 
 Optional: Apex Mechanoids. When active, its Apex Mechtech research comes before the Proxy research.
 
-Not supported: Combat Extended. It widens every mechanitor's command range to 43.9 cells, so the
-Proxy keeps its master's full skills much further away and the Hive path's wider range adds nothing.
+Combat Extended works. It widens every mechanitor's order range to 43.9 cells; the Proxy's skill
+link keeps its own range, so it still weakens with distance and the Hive path still reaches further.
 
 ## Building
 
