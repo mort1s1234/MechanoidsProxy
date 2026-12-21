@@ -106,7 +106,7 @@
 				<capMods>
 					<li>
 						<capacity>Consciousness</capacity>
-						<offset>-0.15</offset>
+						<offset>-0.3</offset>
 					</li>
 					<li>
 						<capacity>Manipulation</capacity>
@@ -126,7 +126,7 @@
 				<capMods>
 					<li>
 						<capacity>Consciousness</capacity>
-						<offset>-0.3</offset>
+						<offset>-0.5</offset>
 					</li>
 					<li>
 						<capacity>Manipulation</capacity>
@@ -150,7 +150,7 @@
 				<capMods>
 					<li>
 						<capacity>Consciousness</capacity>
-						<offset>-0.45</offset>
+						<offset>-0.7</offset>
 					</li>
 					<li>
 						<capacity>Manipulation</capacity>
@@ -174,7 +174,7 @@
 				<capMods>
 					<li>
 						<capacity>Consciousness</capacity>
-						<offset>-0.8</offset>
+						<offset>-0.9</offset>
 					</li>
 					<li>
 						<capacity>Manipulation</capacity>

@@ -23,7 +23,7 @@
 					<maskPath>APMP/Proxy/Mech_Proxy</maskPath>
 					<shaderType>CutoutWithOverlay</shaderType>
 					<graphicClass>Graphic_Multi</graphicClass>
-					<drawSize>2.25</drawSize>
+					<drawSize>1.65</drawSize>
 					<shadowData>
 						<volume>(0.4, 0.8, 0.4)</volume>
 					</shadowData>
@@ -35,7 +35,7 @@
 					<maskPath>APMP/Proxy/Mech_Proxy</maskPath>
 					<shaderType>CutoutWithOverlay</shaderType>
 					<graphicClass>Graphic_Multi</graphicClass>
-					<drawSize>2.25</drawSize>
+					<drawSize>1.65</drawSize>
 					<shadowData>
 						<volume>(0.4, 0.8, 0.4)</volume>
 					</shadowData>
