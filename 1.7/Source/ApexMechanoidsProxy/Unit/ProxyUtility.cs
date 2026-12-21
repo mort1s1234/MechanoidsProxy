@@ -27,6 +27,16 @@ namespace ApexMechanoidsProxy.Unit
             }
         }
 
+        public static Ideo IdeoOf(Pawn pawn)
+        {
+            Ideo own = pawn.Ideo;
+            if (own != null || !pawn.IsProxy())
+            {
+                return own;
+            }
+            return pawn.GetOverseer()?.Ideo;
+        }
+
         public static bool CountsAsHumanlike(Pawn pawn)
         {
             return pawn.RaceProps.Humanlike || pawn.IsProxy();
