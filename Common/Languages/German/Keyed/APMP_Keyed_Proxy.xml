@@ -36,4 +36,5 @@
 	<APMP_AlertProxyWithoutMasterDesc>Der Proxy kopiert die Fertigkeiten seines Meisters über die neuronale Verbindung. Ohne Meister oder mit dem Meister auf einer anderen Karte fallen sie auf null oder fast null. Weise einen Mechanitor zu oder hole den Meister zurück</APMP_AlertProxyWithoutMasterDesc>
 	<APMP_ArkNotMaster>{MASTER_labelShort} steuert die Verbindung und kann nicht aufgenommen werden.</APMP_ArkNotMaster>
 	<APMP_PanopticonCast>{PAWN_labelShort} öffnet das Panoptikum: {COUNT} Feinde markiert.</APMP_PanopticonCast>
+	<APMP_RitualProxyOnlySpectates>{PAWN_labelShort} kann Ritualen nur zusehen, nie eine Rolle übernehmen.</APMP_RitualProxyOnlySpectates>
 </LanguageData>
