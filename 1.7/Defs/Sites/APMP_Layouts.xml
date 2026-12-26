@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ComplexLayoutDef>
+    <defName>APMP_MechanoidOutpost</defName>
+    <workerClass>LayoutWorkerComplex_Ancient</workerClass>
+    <canHaveMultipleLayoutsInRoom>true</canHaveMultipleLayoutsInRoom>
+    <roomRewardCrateFactor>0</roomRewardCrateFactor>
+    <minRoomWidth>8</minRoomWidth>
+    <minRoomHeight>8</minRoomHeight>
+    <areaPrunePercent>0.1</areaPrunePercent>
+    <fixedHostileFactionChance>1</fixedHostileFactionChance>
+    <!-- Structure -->
+    <corridorDef>ComplexCorridor</corridorDef>
+    <wallStuffDef>Steel</wallStuffDef>
+    <doorStuffDef>Steel</doorStuffDef>
+    <wallLampDef MayRequire="Ludeon.RimWorld.Odyssey">AncientEmergencyLight_Green</wallLampDef>
+    <roomDefs>
+      <!-- Special -->
+      <MechChargingRoom MayRequire="Ludeon.RimWorld.Odyssey">
+        <countRange>1</countRange>
+      </MechChargingRoom>
+      <LaunchPad MayRequire="Ludeon.RimWorld.Odyssey">
+        <countRange>1</countRange>
+      </LaunchPad>
+      <MechGravlitePanelRoom MayRequire="Ludeon.RimWorld.Odyssey">
+        <countRange>1</countRange>
+      </MechGravlitePanelRoom>
+      <!-- Decorative -->
+      <AncientRechargeRoom>
+        <weight>1</weight>
+      </AncientRechargeRoom>
+      <AncientMechGestatorRoom>
+        <weight>1</weight>
+      </AncientMechGestatorRoom>
+      <AncientMechGeneratorRoom>
+        <weight>1</weight>
+      </AncientMechGeneratorRoom>
+      <MechStorageRoom MayRequire="Ludeon.RimWorld.Odyssey">0.5</MechStorageRoom>
+      <!-- Threats -->
+      <MechGloomlightRoom MayRequire="Ludeon.RimWorld.Odyssey">0.25</MechGloomlightRoom>
+      <MechGestationRoom MayRequire="Ludeon.RimWorld.Odyssey">1</MechGestationRoom>
+      <MechProcessorRoom MayRequire="Ludeon.RimWorld.Odyssey">1</MechProcessorRoom>
+    </roomDefs>
+    <threats>
+      <SleepingMechanoids />
+      <MechDrop />
+      <FuelNode MayRequire="Ludeon.RimWorld.Ideology">
+        <maxPerRoom>1</maxPerRoom>
+        <selectionWeight>3</selectionWeight>
+      </FuelNode>
+      <RaidTerminal MayRequire="Ludeon.RimWorld.Ideology">
+        <maxPerComplex>1</maxPerComplex>
+        <chancePerComplex>0.5</chancePerComplex>
+      </RaidTerminal>
+    </threats>
+    <junkScaterrers>
+      <Filth_BlastMark>
+        <groupsPerHundredCells>-2~1</groupsPerHundredCells> <!-- ~66% to not appear -->
+        <itemsPerGroup>1~1</itemsPerGroup>
+      </Filth_BlastMark>
+      <Filth_MachineBits>
+        <groupsPerHundredCells>-1~1</groupsPerHundredCells> <!-- ~50% to not appear -->
+        <itemsPerGroup>2~4</itemsPerGroup>
+        <groupDistRange>2~4</groupDistRange>
+      </Filth_MachineBits>
+      <Filth_OilSmear>
+        <groupsPerHundredCells>0~3</groupsPerHundredCells>
+        <itemsPerGroup>2~4</itemsPerGroup>
+        <groupDistRange>3~5</groupDistRange>
+      </Filth_OilSmear>
+      <ChunkMechanoidSlag>
+        <groupsPerHundredCells>1~2</groupsPerHundredCells>
+        <itemsPerGroup>2~4</itemsPerGroup>
+        <groupDistRange>5~6</groupDistRange>
+      </ChunkMechanoidSlag>
+    </junkScaterrers>
+  </ComplexLayoutDef>
+
+  <ComplexLayoutDef>
+    <defName>APMP_MechanoidOutpost_Loot</defName>
+    <workerClass>LayoutWorkerComplex_Mechanitor</workerClass>
+    <canHaveMultipleLayoutsInRoom>true</canHaveMultipleLayoutsInRoom>
+    <roomRewardCrateFactor>0</roomRewardCrateFactor>
+    <minRoomWidth>8</minRoomWidth>
+    <minRoomHeight>8</minRoomHeight>
+    <areaPrunePercent>0.1</areaPrunePercent>
+    <fixedHostileFactionChance>1</fixedHostileFactionChance>
+    <!-- Structure -->
+    <corridorDef>ComplexCorridor</corridorDef>
+    <wallStuffDef>Steel</wallStuffDef>
+    <doorStuffDef>Steel</doorStuffDef>
+    <wallLampDef MayRequire="Ludeon.RimWorld.Odyssey">AncientEmergencyLight_Green</wallLampDef>
+    <roomDefs>
+      <!-- Special -->
+      <MechChargingRoom MayRequire="Ludeon.RimWorld.Odyssey">
+        <countRange>1</countRange>
+      </MechChargingRoom>
+      <LaunchPad MayRequire="Ludeon.RimWorld.Odyssey">
+        <countRange>1</countRange>
+      </LaunchPad>
+      <MechGravlitePanelRoom MayRequire="Ludeon.RimWorld.Odyssey">
+        <countRange>1</countRange>
+      </MechGravlitePanelRoom>
+      <!-- Decorative -->
+      <AncientRechargeRoom>
+        <weight>1</weight>
+      </AncientRechargeRoom>
+      <AncientMechGestatorRoom>
+        <weight>1</weight>
+      </AncientMechGestatorRoom>
+      <AncientMechGeneratorRoom>
+        <weight>1</weight>
+      </AncientMechGeneratorRoom>
+      <MechStorageRoom MayRequire="Ludeon.RimWorld.Odyssey">0.5</MechStorageRoom>
+      <AncientBandNodeRoom>
+        <weight>2</weight>
+        <countRange>1~2</countRange>
+      </AncientBandNodeRoom>
+      <!-- Threats -->
+      <MechGloomlightRoom MayRequire="Ludeon.RimWorld.Odyssey">0.25</MechGloomlightRoom>
+      <MechGestationRoom MayRequire="Ludeon.RimWorld.Odyssey">1</MechGestationRoom>
+      <MechProcessorRoom MayRequire="Ludeon.RimWorld.Odyssey">1</MechProcessorRoom>
+    </roomDefs>
+    <threats>
+      <SleepingMechanoids />
+      <MechDrop />
+      <FuelNode MayRequire="Ludeon.RimWorld.Ideology">
+        <maxPerRoom>1</maxPerRoom>
+        <selectionWeight>3</selectionWeight>
+      </FuelNode>
+      <RaidTerminal MayRequire="Ludeon.RimWorld.Ideology">
+        <maxPerComplex>1</maxPerComplex>
+        <chancePerComplex>0.5</chancePerComplex>
+      </RaidTerminal>
+    </threats>
+    <junkScaterrers>
+      <Filth_BlastMark>
+        <groupsPerHundredCells>-2~1</groupsPerHundredCells> <!-- ~66% to not appear -->
+        <itemsPerGroup>1~1</itemsPerGroup>
+      </Filth_BlastMark>
+      <Filth_MachineBits>
+        <groupsPerHundredCells>-1~1</groupsPerHundredCells> <!-- ~50% to not appear -->
+        <itemsPerGroup>2~4</itemsPerGroup>
+        <groupDistRange>2~4</groupDistRange>
+      </Filth_MachineBits>
+      <Filth_OilSmear>
+        <groupsPerHundredCells>0~3</groupsPerHundredCells>
+        <itemsPerGroup>2~4</itemsPerGroup>
+        <groupDistRange>3~5</groupDistRange>
+      </Filth_OilSmear>
+      <ChunkMechanoidSlag>
+        <groupsPerHundredCells>1~2</groupsPerHundredCells>
+        <itemsPerGroup>2~4</itemsPerGroup>
+        <groupDistRange>5~6</groupDistRange>
+      </ChunkMechanoidSlag>
+    </junkScaterrers>
+  </ComplexLayoutDef>
+
+  <ComplexLayoutDef>
+    <defName>APMP_MechanoidFieldOutpost</defName>
+    <workerClass>LayoutWorker_AncientRuins_Reactor</workerClass>
+    <canHaveMultipleLayoutsInRoom>true</canHaveMultipleLayoutsInRoom>
+    <clearRoomsEntirely>true</clearRoomsEntirely>
+    <minRoomWidth>8</minRoomWidth>
+    <minRoomHeight>8</minRoomHeight>
+    <!-- Structure -->
+    <importantRoomDef>APMP_MechanoidFieldOutpost_EchoTerminal</importantRoomDef>
+    <corridorDef>ComplexCorridor</corridorDef>
+    <wallStuffDef>Steel</wallStuffDef>
+    <doorStuffDef>Steel</doorStuffDef>
+    <wallLampDef MayRequire="Ludeon.RimWorld.Odyssey">AncientEmergencyLight_Green</wallLampDef>
+    <roomDefs>
+      <!-- Special -->
+      <MechChargingRoom MayRequire="Ludeon.RimWorld.Odyssey">
+        <countRange>1</countRange>
+      </MechChargingRoom>
+      <LaunchPad MayRequire="Ludeon.RimWorld.Odyssey">
+        <countRange>1</countRange>
+      </LaunchPad>
+      <MechGravlitePanelRoom MayRequire="Ludeon.RimWorld.Odyssey">
+        <countRange>1</countRange>
+      </MechGravlitePanelRoom>
+      <!-- Decorative -->
+      <AncientRechargeRoom>
+        <weight>1</weight>
+      </AncientRechargeRoom>
+      <AncientMechGestatorRoom>
+        <weight>1</weight>
+      </AncientMechGestatorRoom>
+      <AncientMechGeneratorRoom>
+        <weight>1</weight>
+      </AncientMechGeneratorRoom>
+      <MechStorageRoom MayRequire="Ludeon.RimWorld.Odyssey">0.5</MechStorageRoom>
+      <!-- Threats -->
+      <MechGloomlightRoom MayRequire="Ludeon.RimWorld.Odyssey">0.25</MechGloomlightRoom>
+      <MechGestationRoom MayRequire="Ludeon.RimWorld.Odyssey">1</MechGestationRoom>
+      <MechProcessorRoom MayRequire="Ludeon.RimWorld.Odyssey">1</MechProcessorRoom>
+    </roomDefs>
+    <threats>
+      <SleepingMechanoids />
+      <MechDrop />
+      <FuelNode MayRequire="Ludeon.RimWorld.Ideology">
+        <maxPerRoom>1</maxPerRoom>
+        <selectionWeight>3</selectionWeight>
+      </FuelNode>
+      <RaidTerminal MayRequire="Ludeon.RimWorld.Ideology">
+        <maxPerComplex>1</maxPerComplex>
+        <chancePerComplex>0.5</chancePerComplex>
+      </RaidTerminal>
+    </threats>
+    <junkScaterrers>
+      <Filth_BlastMark>
+        <groupsPerHundredCells>-2~1</groupsPerHundredCells> <!-- ~66% to not appear -->
+        <itemsPerGroup>1~1</itemsPerGroup>
+      </Filth_BlastMark>
+      <Filth_MachineBits>
+        <groupsPerHundredCells>-1~1</groupsPerHundredCells> <!-- ~50% to not appear -->
+        <itemsPerGroup>2~4</itemsPerGroup>
+        <groupDistRange>2~4</groupDistRange>
+      </Filth_MachineBits>
+      <Filth_OilSmear>
+        <groupsPerHundredCells>0~3</groupsPerHundredCells>
+        <itemsPerGroup>2~4</itemsPerGroup>
+        <groupDistRange>3~5</groupDistRange>
+      </Filth_OilSmear>
+      <ChunkMechanoidSlag>
+        <groupsPerHundredCells>1~2</groupsPerHundredCells>
+        <itemsPerGroup>2~4</itemsPerGroup>
+        <groupDistRange>5~6</groupDistRange>
+      </ChunkMechanoidSlag>
+    </junkScaterrers>
+  </ComplexLayoutDef>
+
+</Defs>

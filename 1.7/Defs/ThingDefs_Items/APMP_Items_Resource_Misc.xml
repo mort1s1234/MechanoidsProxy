@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="ResourceBase">
+    <defName>APMP_EchoCore</defName>
+    <label>echo core</label>
+    <description>TODO.</description>
+    <graphicData>
+      <graphicClass>Graphic_StackCount</graphicClass>
+      <texPath>EchoCore</texPath>
+    </graphicData>
+    <useHitPoints>false</useHitPoints>
+    <statBases>
+      <MarketValue>1250</MarketValue>
+      <Flammability>0</Flammability>
+      <Mass>5</Mass>
+      <Beauty>0</Beauty>
+      <DeteriorationRate>0</DeteriorationRate>
+    </statBases>
+    <genericMarketSellable>false</genericMarketSellable>
+    <tradeability>None</tradeability>
+    <techLevel>Spacer</techLevel>
+    <thingCategories>
+      <li>Manufactured</li>
+    </thingCategories>
+    <stackLimit>5</stackLimit>
+  </ThingDef>
+
+</Defs>

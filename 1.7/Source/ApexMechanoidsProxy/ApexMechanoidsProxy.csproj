@@ -84,6 +84,18 @@
     <Compile Include="Paths\Patches\Patch_MechanitorUtility_HiveMalfunction.cs" />
     <Compile Include="Paths\Patches\Patch_MechanitorUtility_HiveRelay.cs" />
     <Compile Include="Paths\HiveRelay.cs" />
+    <Compile Include="Quests\GenStep_Boss_MechanoidDestroyer.cs" />
+    <Compile Include="Quests\GenStep_Boss_Proxy.cs" />
+    <Compile Include="Quests\GenStep_MechanoidOutpost.cs" />
+    <Compile Include="Quests\GenStep_MechanoidFieldOutpost.cs" />
+    <Compile Include="Quests\GenStep_SteelRaiders.cs" />
+    <Compile Include="Quests\QuestNode_Root_CrashedSpecialTransport.cs" />
+    <Compile Include="Quests\QuestNode_Root_MechanoidDestroyer_DistressCall.cs" />
+    <Compile Include="Quests\QuestNode_Root_MechanoidDestroyer.cs" />
+    <Compile Include="Quests\QuestNode_Root_MechanoidFieldOutpost.cs" />
+    <Compile Include="Quests\QuestNode_Root_SteelRaiders.cs" />
+    <Compile Include="Quests\RoomContents_EchoTerminal.cs" />
+    <Compile Include="Quests\SitePartWorker_DistressCall_MechanoidDestroyer.cs" />
     <Compile Include="Story\ProxyStory.cs" />
   </ItemGroup>
 

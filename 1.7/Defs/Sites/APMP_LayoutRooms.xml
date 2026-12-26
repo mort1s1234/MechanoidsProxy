@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  
+  <LayoutRoomDef>
+    <defName>APMP_MechanoidFieldOutpost_EchoTerminal</defName>
+    <roomContentsWorkerType>ApexMechanoidsProxy.Quests.RoomContents_EchoTerminal</roomContentsWorkerType>
+    <dontPlaceRandomly>true</dontPlaceRandomly>
+    <isValidPlayerSpawnRoom>false</isValidPlayerSpawnRoom>
+    <minSingleRectWidth>7</minSingleRectWidth>
+    <minSingleRectHeight>7</minSingleRectHeight>
+    <floorTypes>
+      <li>PavedTile</li>
+    </floorTypes>
+    <edgeTerrain>MetalTile</edgeTerrain>
+    <scatter>
+      <AncientLargeCrate>
+        <groupsPerHundredCells>2~4</groupsPerHundredCells>
+        <itemsPerGroup>3~6</itemsPerGroup>
+        <groupDistRange>2~5</groupDistRange>
+      </AncientLargeCrate>
+    </scatter>
+    <scatterTerrain>
+      <Soil>
+        <groupsPerHundredCells>2~3</groupsPerHundredCells>
+        <itemsPerGroup>4~6</itemsPerGroup>
+        <groupDistRange>2~3</groupDistRange>
+      </Soil>
+    </scatterTerrain>
+  </LayoutRoomDef>
+
+</Defs>

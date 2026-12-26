@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <SitePartDef Name="APMP_QuestLocationsBase" Abstract="True">
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <expandingIconTexture>World/WorldObjects/Expanding/Sites/ConditionCauser</expandingIconTexture>
+    <gravShipsCanLandOn>true</gravShipsCanLandOn>
+    <wantsThreatPoints>true</wantsThreatPoints>
+    <disallowsAutomaticDetectionTimerStart>true</disallowsAutomaticDetectionTimerStart>
+    <leaveAbandonedSettlement>true</leaveAbandonedSettlement>
+    <minMapSize>(200, 0, 200)</minMapSize>
+    <considerEnteringAsAttack>false</considerEnteringAsAttack>
+  </SitePartDef>
+
+  <!--  Mechanoid Destroyer  -->
+  <SitePartDef ParentName="APMP_QuestLocationsBase">
+    <defName>APMP_Site_MechanoidDestroyer_DistressCall</defName>
+    <label>{FACTION_name} distress signal</label>
+    <workerClass>ApexMechanoidsProxy.Quests.SitePartWorker_DistressCall_MechanoidDestroyer</workerClass>
+    <description>You've intercepted a distress signal from this outpost. The threat is unknown, but the caller offered everything in the camp as a reward for help.</description>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <expandingIconTexture>World/WorldObjects/Expanding/Sites/DistressCall</expandingIconTexture>
+    <approachOrderString>Investigate {0}</approachOrderString>
+    <approachingReportString>Investigating {0}.</approachingReportString>
+    <requiresFaction>true</requiresFaction>
+    <ignoreIllegalLabelCharacterConfigError>true</ignoreIllegalLabelCharacterConfigError>
+    <showFactionInInspectString>true</showFactionInInspectString>
+    <applyFactionColorToSiteTexture>true</applyFactionColorToSiteTexture>
+    <selectionWeight>4</selectionWeight>
+    <tags>
+      <li>APMP_Site_MechanoidDestroyer_DistressCall</li>
+    </tags>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>APMP_Site_MechanoidDestroyer_DistressCall_Settlement</defName>
+    <linkWithSite>APMP_Site_MechanoidDestroyer_DistressCall</linkWithSite>
+    <order>400</order>
+    <genStep Class="GenStep_Settlement">
+      <count>1</count>
+      <nearMapCenter>true</nearMapCenter>
+      <generatePawns>false</generatePawns>
+      <postProcessSettlementParams>
+        <clearBuildingFaction>true</clearBuildingFaction>
+      </postProcessSettlementParams>
+    </genStep>
+  </GenStepDef>
+  <GenStepDef>
+    <defName>APMP_Site_MechanoidDestroyer_DistressCall_BurntPatches</defName>
+    <linkWithSite>APMP_Site_MechanoidDestroyer_DistressCall</linkWithSite>
+    <order>950</order>
+    <genStep Class="GenStep_BurntPatches" />
+  </GenStepDef>
+  <GenStepDef>
+    <defName>APMP_Boss_MechanoidDestroyerr_DistressCall</defName>
+    <linkWithSite>APMP_Site_MechanoidDestroyer_DistressCall</linkWithSite>
+    <order>1600</order>
+    <genStep Class="ApexMechanoidsProxy.Quests.GenStep_Boss_MechanoidDestroyer" />
+  </GenStepDef>
+
+  <SitePartDef ParentName="APMP_QuestLocationsBase">
+    <defName>APMP_Site_MechanoidDestroyer</defName>
+    <label>mechanoid destroyer</label>
+    <description>TODO.</description>
+    <tags>
+      <li>APMP_MechanoidDestroyer</li>
+    </tags>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>APMP_MechanoidDestroyer</defName>
+    <linkWithSite>APMP_Site_MechanoidDestroyer</linkWithSite>
+    <order>740</order>
+    <genStep Class="ApexMechanoidsProxy.Quests.GenStep_MechanoidOutpost"/>
+    <preventsGenSteps>
+      <!--  incompatible with these, they would just conflict  -->
+      <li MayRequire="Ludeon.RimWorld.Odyssey">AncientReactor</li>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">AncientRuins_Scarlands</li>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">FrozenRuins</li>
+    </preventsGenSteps>
+  </GenStepDef>
+  <GenStepDef>
+    <defName>APMP_Boss_MechanoidDestroyer</defName>
+    <linkWithSite>APMP_Site_MechanoidDestroyer</linkWithSite>
+    <order>1600</order>
+    <genStep Class="ApexMechanoidsProxy.Quests.GenStep_Boss_MechanoidDestroyer" />
+  </GenStepDef>
+
+  <!--  Mechanoid Field Outpost  -->
+  <SitePartDef ParentName="APMP_QuestLocationsBase">
+    <defName>APMP_Site_MechanoidFieldOutpost</defName>
+    <label>mechanoid field outpost</label>
+    <description>TODO.</description>
+    <tags>
+      <li>APMP_MechanoidFieldOutpost</li>
+    </tags>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>APMP_MechanoidFieldOutpost</defName>
+    <linkWithSite>APMP_Site_MechanoidFieldOutpost</linkWithSite>
+    <order>740</order>
+    <genStep Class="ApexMechanoidsProxy.Quests.GenStep_MechanoidFieldOutpost"/>
+    <preventsGenSteps>
+      <!--  incompatible with these, they would just conflict  -->
+      <li MayRequire="Ludeon.RimWorld.Odyssey">AncientReactor</li>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">AncientRuins_Scarlands</li>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">FrozenRuins</li>
+    </preventsGenSteps>
+  </GenStepDef>
+
+  <!--  Steel Raiders  -->
+  <SitePartDef ParentName="APMP_QuestLocationsBase">
+    <defName>APMP_Site_SteelRaiders</defName>
+    <label>steel raiders</label>
+    <description>TODO.</description>
+    <tags>
+      <li>APMP_SteelRaiders</li>
+    </tags>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>APMP_SteelRaiders</defName>
+    <linkWithSite>APMP_Site_SteelRaiders</linkWithSite>
+    <order>740</order>
+    <genStep Class="ApexMechanoidsProxy.Quests.GenStep_SteelRaiders"/>
+    <preventsGenSteps>
+      <!--  incompatible with these, they would just conflict  -->
+      <li MayRequire="Ludeon.RimWorld.Odyssey">AncientReactor</li>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">AncientRuins_Scarlands</li>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">FrozenRuins</li>
+    </preventsGenSteps>
+  </GenStepDef>
+  <GenStepDef>
+    <defName>APMP_BossGroup_Proxy</defName>
+    <linkWithSite>APMP_Site_SteelRaiders</linkWithSite>
+    <order>1600</order>
+    <genStep Class="ApexMechanoidsProxy.Quests.GenStep_Boss_Proxy" />
+  </GenStepDef>
+
+</Defs>

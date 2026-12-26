@@ -49,7 +49,7 @@
 
 				<li Class="ScenPart_StartingMech">
 					<def>StartingMech</def>
-					<mechKind>APMP_Mech_Proxy</mechKind>
+					<mechKind>APMP_MechKind_Proxy</mechKind>
 					<overseenByPlayerPawnChance>1</overseenByPlayerPawnChance>
 				</li>
 				<li Class="ScenPart_StartingMech">

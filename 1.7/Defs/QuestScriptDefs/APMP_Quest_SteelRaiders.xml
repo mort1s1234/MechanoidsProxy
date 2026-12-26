@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <QuestScriptDef>
+    <defName>APMP_SteelRaiders</defName>
+    <isRootSpecial>true</isRootSpecial>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Steel raiders</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->TODO.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <canOccurOnAllPlanetLayers>true</canOccurOnAllPlanetLayers>
+    <root Class="ApexMechanoidsProxy.Quests.QuestNode_Root_SteelRaiders">
+      <distanceFromColonyRange>5~30</distanceFromColonyRange>
+      <selectLandmarkChance>0</selectLandmarkChance>
+      <allowedBiomes>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">Scarlands</li>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">LavaField</li>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">Glowforest</li>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">GlacialPlain</li>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">Grasslands</li>
+        <li>Desert</li>
+        <li>ExtremeDesert</li>
+        <li>IceSheet</li>
+        <li>Tundra</li>
+      </allowedBiomes>
+    </root>
+  </QuestScriptDef>
+
+</Defs>
