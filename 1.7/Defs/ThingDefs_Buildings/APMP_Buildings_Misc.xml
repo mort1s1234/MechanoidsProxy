@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>APMP_CrashedSpecialTransport</defName>
+    <label>crashed special transport</label>
+    <description>An crashed special transport.</description>
+    <altitudeLayer>Building</altitudeLayer>
+    <pathCost>50</pathCost>
+    <blockWind>true</blockWind>
+    <passability>Impassable</passability>
+    <canOverlapZones>true</canOverlapZones>
+    <fillPercent>1.0</fillPercent>
+    <size>(5,3)</size>
+    <graphicData>
+      <texPath>Things/Building/Misc/CrashedShuttle</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(6,3)</drawSize>
+      <color>(162,164,149)</color>
+      <shadowData>
+        <volume>(4.1, 1.0, 1.8)</volume>
+        <offset>(0, 0, -0.1)</offset>
+      </shadowData>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>1000</MaxHitPoints>
+      <Flammability>1</Flammability>
+    </statBases>
+    <tickerType>Normal</tickerType>
+    <killedLeavings>
+      <Uranium>50</Uranium>
+      <ChunkSlagSteel>4</ChunkSlagSteel>
+      <ComponentIndustrial>4</ComponentIndustrial>
+    </killedLeavings>
+    <rotatable>false</rotatable>
+    <selectable>true</selectable>
+    <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+    <soundImpactDefault>BulletImpact_Metal</soundImpactDefault>
+    <drawerType>MapMeshOnly</drawerType>
+    <repairEffect>ConstructMetal</repairEffect>
+    <forceDebugSpawnable>true</forceDebugSpawnable>
+    <uiIconScale>1.4</uiIconScale>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-2)</interactionCellOffset>
+    <building>
+      <claimable>false</claimable>
+      <destroySound>BuildingDestroyed_Metal_Big</destroySound>
+    </building>
+    <comps>
+      <li Class="CompProperties_Hackable">
+        <defence>45000</defence>  <!-- ~ 18 hrs for 10 intellect hacker -->
+        <effectHacking>HackingTerminal</effectHacking>
+        <notHackedInspectString>Hack to obtain echo core.</notHackedInspectString>
+        <hackedMessage>{HACKER_labelShort} has finished hacking {SUBJECT_definite}.</hackedMessage> 
+        
+        <hackedLetterLabel>Gravcore obtained</hackedLetterLabel> 
+        <hackedLetterText>You've obtained a echo core from the terminal.\n\nThe terminal is shutting down and the toxic fallout is already beginning to clear.</hackedLetterText>
+        <hackedLetterDef>PositiveEvent</hackedLetterDef>
+
+        <dropOnHacked>
+          <APMP_EchoCore />
+        </dropOnHacked>
+        <intellectualSkillPrerequisite>6</intellectualSkillPrerequisite>
+      </li>
+      <li Class="CompProperties_Explosive">
+        <explosiveRadius>6</explosiveRadius>
+        <explosiveDamageType>Bomb</explosiveDamageType>
+        <wickTicks>1800</wickTicks>
+        <chanceNeverExplodeFromDamage>1</chanceNeverExplodeFromDamage>
+        <wickMessages>
+          <li>
+            <wickMessagekey>SelfDestructCountdown</wickMessagekey>
+            <messageType>NeutralEvent</messageType>
+            <ticksLeft>1800</ticksLeft><!-- 30 seconds -->
+          </li>
+          <li>
+            <wickMessagekey>SelfDestructCountdown</wickMessagekey>
+            <messageType>NeutralEvent</messageType>
+            <ticksLeft>1200</ticksLeft><!-- 20 seconds -->
+          </li>
+          <li>
+            <wickMessagekey>SelfDestructCountdown</wickMessagekey>
+            <messageType>NeutralEvent</messageType>
+            <ticksLeft>600</ticksLeft><!-- 10 seconds -->
+          </li>
+        </wickMessages>
+      </li>
+      <li Class="CompProperties_AmbientSound">
+        <sound>SpacedroneIdle_Ambience</sound>
+        <disableOnHacked>true</disableOnHacked>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>APMP_EchoTerminal</defName>
+    <label>echo terminal</label>
+    <description>TODO.</description>
+    <statBases>
+      <MaxHitPoints>600</MaxHitPoints>
+      <Flammability>0</Flammability>
+    </statBases>
+    <graphicData>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <texPath>EchoTerminal/EchoTerminal</texPath>
+      <drawSize>(5, 5)</drawSize>
+    </graphicData>
+    <dontPrint>true</dontPrint> <!-- Printed onto map mesh by comp -->
+    <size>(5, 5)</size>
+    <tickerType>Normal</tickerType>
+    <fillPercent>0.6</fillPercent>
+    <canOverlapZones>false</canOverlapZones>
+    <passability>Impassable</passability>
+    <pathCost>20</pathCost>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(-2,0,3)</interactionCellOffset>
+    <killedLeavings>
+      <ChunkSlagSteel>4</ChunkSlagSteel>
+      <GravlitePanel>50</GravlitePanel>
+    </killedLeavings>
+    <building>
+      <claimable>false</claimable>
+      <deconstructible>false</deconstructible>
+      <repairable>false</repairable>
+    </building>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerPlantAncientReactor</compClass>
+        <basePowerConsumption>-4000</basePowerConsumption>
+        <transmitsPower>true</transmitsPower>
+      </li>
+      <li Class="CompProperties_CausesGameCondition">
+        <compClass>CompCauseGameCondition_AncientReactor</compClass>
+        <conditionDef>ToxicFallout</conditionDef>
+        <worldRange>0</worldRange>
+        <hideSource>true</hideSource>
+      </li>
+      <li Class="CompProperties_Hackable">
+        <defence>9000</defence>
+        <effectHacking>HackingTerminal</effectHacking>
+        <lockoutDurationHoursRange>12~18</lockoutDurationHoursRange>
+        <showProgressAfterHackCompletion>false</showProgressAfterHackCompletion>
+        <notHackedInspectString>Hack to obtain echo core.</notHackedInspectString>
+        <hackedMessage>{HACKER_labelShort} has finished hacking {SUBJECT_definite}.</hackedMessage> 
+        
+        <hackedLetterLabel>Gravcore obtained</hackedLetterLabel> 
+        <hackedLetterText>You've obtained a echo core from the terminal.\n\nThe terminal is shutting down and the toxic fallout is already beginning to clear.</hackedLetterText>
+        <hackedLetterDef>PositiveEvent</hackedLetterDef>
+        
+        <destroyedLetterLabel>Gravcore obtained</destroyedLetterLabel>
+        <destroyedLetterText>You've obtained a echo core from the terminal.\n\nThe terminal is shutting down and the toxic fallout is already beginning to clear.</destroyedLetterText>
+        <destroyedLetterDef>PositiveEvent</destroyedLetterDef>
+        
+        <unhackedGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>EchoTerminal/EchoTerminal</texPath>
+          <drawSize>(5, 5)</drawSize>
+        </unhackedGraphicData>
+        
+        <hackedGraphicData>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <texPath>EchoTerminal/EchoTerminal_Off</texPath>
+          <drawSize>(5, 5)</drawSize>
+        </hackedGraphicData>
+
+        <dropOnHacked>
+          <APMP_EchoCore />
+        </dropOnHacked>
+        <dropOnDestroyed>
+          <APMP_EchoCore />
+        </dropOnDestroyed>
+        <intellectualSkillPrerequisite>6</intellectualSkillPrerequisite>
+      </li>
+      <li Class="CompProperties_Explosive">
+        <explosiveRadius>9.9</explosiveRadius>
+        <explosiveDamageType>Bomb</explosiveDamageType>
+        <destroyThingOnExplosionSize>2</destroyThingOnExplosionSize>
+        <startWickHitPointsPercent>0.5</startWickHitPointsPercent>
+        <wickTicks>200~240</wickTicks>
+      </li>
+      <li Class="CompProperties_LetterOnRevealed">
+        <label>Echo terminal</label>
+        <text>You've discovered the echo terminal. Hack it or destroy it to obtain a echo core and end the toxic fallout.\n\nBe warned, it may explode if damaged.</text>
+        <letterDef>NeutralEvent</letterDef>
+      </li>
+    </comps>
+  </ThingDef>
+
+</Defs>

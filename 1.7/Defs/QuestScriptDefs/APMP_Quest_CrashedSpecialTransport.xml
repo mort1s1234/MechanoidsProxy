@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <QuestScriptDef MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>APMP_CrashedSpecialTransport</defName>
+    <autoAccept>true</autoAccept>
+    <isRootSpecial>true</isRootSpecial>
+    <questNameRules>
+      <rulesStrings>
+        <li>questName->Crashed special transport</li>
+      </rulesStrings>
+    </questNameRules>
+    <questDescriptionRules>
+      <rulesStrings>
+        <li>questDescription->TODO.</li>
+      </rulesStrings>
+    </questDescriptionRules>
+    <canOccurOnAllPlanetLayers>true</canOccurOnAllPlanetLayers>
+    <root Class="ApexMechanoidsProxy.Quests.QuestNode_Root_CrashedSpecialTransport" />
+  </QuestScriptDef>
+
+</Defs>

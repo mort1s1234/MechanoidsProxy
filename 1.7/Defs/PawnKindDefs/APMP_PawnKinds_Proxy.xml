@@ -2,7 +2,7 @@
 <Defs>
 
 	<PawnKindDef ParentName="BaseMechanoidKind">
-		<defName>APMP_Mech_Proxy</defName>
+		<defName>APMP_MechKind_Proxy</defName>
 		<label>proxy</label>
 		<race>APMP_Mech_Proxy</race>
 		<combatPower>250</combatPower>

@@ -66,7 +66,7 @@ namespace ApexMechanoidsProxy.Story
             WorldComponent_NovelTracker tracker = Tracker;
             foreach (ProxyPath path in Paths)
             {
-                tracker?.ClearDialogueFlag(proxy, PathFlagPrefix + path);
+                tracker?.SetDialogueFlag(proxy, PathFlagPrefix + path);
             }
         }
     }
