@@ -19,8 +19,8 @@
 		<lifeStages>
 			<li>
 				<bodyGraphicData>
-					<texPath>APMP/Proxy/Proxy</texPath>
-					<maskPath>APMP/Proxy/Mech_Proxy</maskPath>
+					<texPath>Things/Pawn/Mechanoid/Proxy/Proxy</texPath>
+					<maskPath>Things/Pawn/Mechanoid/Proxy/Mech_Proxy</maskPath>
 					<shaderType>CutoutWithOverlay</shaderType>
 					<graphicClass>Graphic_Multi</graphicClass>
 					<drawSize>1.65</drawSize>
@@ -31,8 +31,8 @@
 			</li>
 			<li>
 				<bodyGraphicData>
-					<texPath>APMP/Proxy/ProxyAncient</texPath>
-					<maskPath>APMP/Proxy/Mech_Proxy</maskPath>
+					<texPath>Things/Pawn/Mechanoid/Proxy/ProxyAncient</texPath>
+					<maskPath>Things/Pawn/Mechanoid/Proxy/Mech_Proxy</maskPath>
 					<shaderType>CutoutWithOverlay</shaderType>
 					<graphicClass>Graphic_Multi</graphicClass>
 					<drawSize>1.65</drawSize>
